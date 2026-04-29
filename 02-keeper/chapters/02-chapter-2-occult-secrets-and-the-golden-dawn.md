@@ -1,1512 +1,675 @@
 # Chapter 2: Occult Secrets & the Golden Dawn
 
-CHAPTER 2:
-  OCCULT SECRETS
+## Occult Secrets
 & THE GOLDEN DAWN
-“Nearly all the…gentlemen were members of secret societies and…
-pursued their studies in the direction of magic, deeming they could
-ultimately resolve the nature and use of all occult powers into a
-scientific system.”
 
-T
-                      —Emma Hardinge Britten, Ghost Land (1876)
+“Nearly all the…gentlemen were members of secret societies and… pursued their studies in the direction of magic, deeming they could ultimately resolve the nature and use of all occult powers into a scientific system.” —Emma Hardinge Britten, Ghost Land (1876)
 
-        his chapter covers various occult topics, such as séances,
-        the inner workings of the Hermetic Order of the Golden
-        Dawn for Keepers who wish to make use of that organization
-        in their games, an introduction to the practice and perils
-of Astral travel, as well as Mythos tomes. In addition, the rules for
-reading Mythos tomes and casting spells are here, too.
+This chapter covers various occult topics, such as séances, the inner workings of the Hermetic Order of the Golden Dawn for Keepers who wish to make use of that organization in their games, an introduction to the practice and perils of Astral travel, as well as Mythos tomes. In addition, the rules for reading Mythos tomes and casting spells are here, too.
 
-OCCULT ORIGINS OF THE BRITISH EMPIRE
-Doctor John Dee (1527–1608 or 1609), the court astronomer to
-Queen Elizabeth, and her “Royal Advisor in Mystic Secrets,” was
-the man who invented the term “The British Empire.” He was a
-passionate advocate for colonizing the Americas. In addition,
-he talked to “angels” and received the Enochian language from
-them, was an alchemist who claimed to be able to create gold,
-and translated the Necronomicon from Latin into English in 1586.
-His house was in Mortlake, west of London, where he amassed a
-huge occult library, but an unruly mob vandalized and ransacked
-his home and library while he was abroad in Bohemia. He died
+## Occult Origins Of The British Empire
 
-                                                                                                      CHAPTER 2
+Doctor John Dee (1527–1608 or 1609), the court astronomer to Queen Elizabeth, and her “Royal Advisor in Mystic Secrets,” was the man who invented the term “The British Empire.” He was a passionate advocate for colonizing the Americas. In addition, he talked to “angels” and received the Enochian language from them, was an alchemist who claimed to be able to create gold, and translated the Necronomicon from Latin into English in 1586. His house was in Mortlake, west of London, where he amassed a huge occult library, but an unruly mob vandalized and ransacked his home and library while he was abroad in Bohemia. He died
 
-                                                     in poverty and obscurity after Elizabeth’s successor             remain lit, although most practitioners claim their
-                                                     James I rejected and stopped supporting him.                     powers work best with the gaslight turned down
-                                                        Sometime before May 1593, he performed a                      extremely low. It is customary for mediums to be
-                                                     summoning ritual on the Isle of Dogs, a peninsula                held or restrained in some way to prevent them using
-Previous page: Surprises Await on the Astral Plane
+in poverty and obscurity after Elizabeth’s successor James I rejected and stopped supporting him. Sometime before May 1593, he performed a summoning ritual on the Isle of Dogs, a peninsula formed by a loop in the River Thames, east of the City of London. This ritual led to the death shortly thereafter of playwright Christopher Marlowe, designated as a sacrifice. It was this ritual that tipped the hand of chance over centuries and generations, and raised Britain up to become the first truly global imperial power. The name of the entity invoked was not recorded, but was presumably one from the pages of the Necronomicon. The Isle of Dogs is, by the late-Victorian period, highly industrialized and the home to the West India Docks (from 1802), East India Docks (from 1806), and Millwall Dock (from 1868); however, just to the east of Millwall Dock is an open, undeveloped (and quite smelly) area known as the Mudchute, used for the dumping of silt and for football (soccer) fields, and John Dee‘s cobbled ritual circle is still there for all to see, marked by a curb of stones—someone has maintained it. It is known in occult circles as the Omphalos (navel, sacred center) of Britain and is aligned to several culturally significant sites including St. Paul’s Cathedral and some of Hawksmoor’s Churches (see Chapter 5, page 147).
 
-                                                     formed by a loop in the River Thames, east of the                parlor tricks to fool their audience. It is from this that
-                                                     City of London. This ritual led to the death shortly             the practice of everyone holding hands around the
-                                                     thereafter of playwright Christopher Marlowe,                    table becomes common, although such precautions
-                                                     designated as a sacrifice. It was this ritual that tipped        are easily overcome as fraudsters are not above using
-                                                     the hand of chance over centuries and generations,               a false hand or two to allow them to work unnoticed.
-                                                     and raised Britain up to become the first truly global              Often the medium enters a trance state to better
-                                                     imperial power. The name of the entity invoked was               communicate with the spirits, after which a variety
-                                                     not recorded, but was presumably one from the pages              of effects might manifest. In 1871, Kate Fox’s English
-                                                     of the Necronomicon.                                             husband, H. D. Jencken, produced a list of the
-                                                        The Isle of Dogs is, by the late-Victorian period,            “materializations” that attendees at a séance might
-                                                     highly industrialized and the home to the West India             expect to witness:
-                                                     Docks (from 1802), East India Docks (from 1806),
-                                                     and Millwall Dock (from 1868); however, just to the               • Hearing rapping and knocking.
-                                                     east of Millwall Dock is an open, undeveloped (and                • The medium being untroubled by heat from hot
-                                                     quite smelly) area known as the Mudchute, used for                  coals.
-                                                     the dumping of silt and for football (soccer) fields,             • Movement of objects and levitation of the medium
-                                                     and John Dee‘s cobbled ritual circle is still there for             or furniture.
-                                                     all to see, marked by a curb of stones—someone has                • Hearing words, phrases, music (sung or played on
-                                                     maintained it.                                                      an instrument), and animal or bird calls.
-                                                        It is known in occult circles as the Omphalos                  • Spirit writing through the hand of the medium
-                                                     (navel, sacred center) of Britain and is aligned to                 (“automatic writing”).
-                                                     several culturally significant sites including St. Paul’s         • Sketching of natural objects, such as flowers, and
-                                                     Cathedral and some of Hawksmoor’s Churches (see                     people.
-                                                     Chapter 5, page 147).                                             • Writing on a slate or on paper by the spirit.
-                                                                                                                       • Levitation of uncontained fluids.
+RUNNING SÉANCES
 
-                                                     RUNNING SÉANCES                                                     Other effects produced by mediums included
-                                                     A séance is a classic scene of Victorian literature              the production of ectoplasm (a glowing, gauze-like
-                                                     and an ideal setting for part of an investigation.               substance produced by the interaction of spirits during
-                                                     Investigators might encounter a spirit medium in                 the medium’s trance, often appearing from the mouth
-                                                     either a public meeting (meeting sizes varied from               or ears of the medium’s body), lights, glowing limbs,
-                                                     small gatherings to halls filled with hundreds or even           and musical instruments that played themselves.
-                                                     thousands of people) or a private reading, either in                It is also extremely common to tie up the medium in
-                                                     the medium’s residence or a private home.                        a “cabinet,” which may simply be an adjoining room,
-                                                        Public meetings are often not “materializations”              and the sitters sing hymns until the cabinet produces
-                                                     (see below) but rather demonstrations of clairvoyant             various floating lights, musical noises, glowing faces,
-                                                     “tests” (i.e., “cold readings,” as performed by modern,          and suchlike. When the lights go up, the medium is
-                                                     stage mind-readers), since in larger gatherings, one             still bound hand and foot. What possible explanation
-                                                     can play the odds. Some mediums go to great lengths              can there be but the supernatural?
-                                                     in their research, memorizing recent death notices                  It is up to the Keeper whether a spiritualist holds real
-                                                     in the papers to gather background information on                power, is a fraudster, or just self-deluded. Everything
-                                                     potential audience members, and compiling “test                  in the list above can be faked. The methods used by
-                                                     books” or “blue books” of client information that they           a fake medium depend on the circumstances. In their
-                                                     pass around among fellow mediums.                                own rooms, they can use any props available to stage
-                                                        Private séances tend to take place under stricter             magicians—hidden wires, noise-makers, wax hands
-                                                     conditions, usually dictated by the medium. Carrying             for that sepulchral touch, prop furniture that allows
-                                                     out meetings in the dark fell out of fashion after a few         a tethered medium to move around in the dark, even
-                                                     high-profile critics like stage magicians Maskelyne              fake walls hiding confederates. Some mediums are
-                                                     and Houdini exposed a series of frauds, so gas lamps             practiced escapologists.
+A séance is a classic scene of Victorian literature and an ideal setting for part of an investigation. Investigators might encounter a spirit medium in either a public meeting (meeting sizes varied from small gatherings to halls filled with hundreds or even thousands of people) or a private reading, either in the medium’s residence or a private home. Public meetings are often not “materializations” (see below) but rather demonstrations of clairvoyant “tests” (i.e., “cold readings,” as performed by modern, stage mind-readers), since in larger gatherings, one can play the odds. Some mediums go to great lengths in their research, memorizing recent death notices in the papers to gather background information on potential audience members, and compiling “test books” or “blue books” of client information that they pass around among fellow mediums. Private séances tend to take place under stricter conditions, usually dictated by the medium. Carrying out meetings in the dark fell out of fashion after a few high-profile critics like stage magicians Maskelyne and Houdini exposed a series of frauds, so gas lamps
 
-                                       OCCULT SECRETS
-                                     & THE GOLDEN DAWN
+remain lit, although most practitioners claim their powers work best with the gaslight turned down extremely low. It is customary for mediums to be held or restrained in some way to prevent them using parlor tricks to fool their audience. It is from this that the practice of everyone holding hands around the table becomes common, although such precautions are easily overcome as fraudsters are not above using a false hand or two to allow them to work unnoticed. Often the medium enters a trance state to better communicate with the spirits, after which a variety of effects might manifest. In 1871, Kate Fox’s English husband, H. D. Jencken, produced a list of the “materializations” that attendees at a séance might expect to witness:
 
-   They may have an assistant (or several) in on the              inhabitants of past ages, secondary personalities, and
-deception, manipulating props, acting as the ghosts,              malign Mythos entities.
-or just distracting clients. Fraudulent mediums make
-“ectoplasm” by swallowing fine muslin and then                    RULES FOR A SÉANCE
-regurgitating it at the right moment. Strategically                 If the investigators wish to engage a “real” psychic
-placed phosphorous creates luminescent effects, and               for a sitting, or an investigator wishes to try, use half
-it is easily extracted from match-heads.                          POW (or Pulp Cthulhu Medium skill) to determine
-   NPC mediums should have high skill values in                   how successful the medium is in contacting the “other
-Sleight of Hand, Psychology, and Fast Talk, the better            side.” Each session of mediumship costs 1D10 magic
-to wriggle out of ropes and improvise pronouncements              points and lasts as long as the Keeper desires. With
-from beyond the grave.                                            success, the medium falls into a trance state and may,
-   Of course, sooner or later an investigator group is            at the Keeper’s discretion, summon the presence of
-likely to run across a séance where the phenomena                 a deceased person or another entity, and thereby do
-are not entirely mundane—this is Call of Cthulhu after            one or more of the following:
-all. Once the way is open, or the call put out by the
-medium, a wide range of beings from other dimensions               • Answer questions.
-may manifest, including the dead, the denizens of                  • Relate a message.
-the Astral Plane, interdimensional intelligences,
+- Hearing rapping and knocking. • The medium being untroubled by heat from hot coals. • Movement of objects and levitation of the medium or furniture. • Hearing words, phrases, music (sung or played on an instrument), and animal or bird calls. • Spirit writing through the hand of the medium (“automatic writing”). • Sketching of natural objects, such as flowers, and people. • Writing on a slate or on paper by the spirit. • Levitation of uncontained fluids.
 
-                                  THE TRUTH ABOUT THE GOLDEN DAWN
-    It is your decision as Keeper as to how much actual              As Keeper, you are free to spin things
-    Mythos magic the Golden Dawn has available,                   differently, and for Pulp Cthulhu games, that is
-    and how much knowledge its NPC members have                   an excellent option; make heavy-hitting spells
-    of the Mythos. You are free to rule that Hermetic             available to occultists, if you like. Maybe the
-    Magic is just nonsense, and that the Golden Dawn              Golden Dawn secretly devotes itself to combating
-    simply consists of self-deluding though harmless              the Mythos, and the Adepts are out every
-    middle-class dabblers on the fringes of the true,             weekend closing Gates and combating insane
-    unspeakably awful, occult reality. It may be that             sorcerers. Or, alternatively, perhaps one of the
-    the Order’s members do know some “real” magic                 Adept cliques secretly worships Yog-Sothoth
-    but only Folk magic (see The Grand Grimoire of                or some similar entity—Mathers and Farr both
-    Cthulhu Mythos Magic for more on that).                       have gathered loyal circles, and Crowley is just
-       This chapter, however, presumes that Hermetic              begging to become a Call of Cthulhu antagonist
-    magic does have real in-game effects, though not              of some form. In such cases, the investigators may
-    overly powerful ones. It also assumes that most               find they have stumbled into a hornets’ nest of
-    members, including Adepts, have no particular                 betrayal and cosmic evil. The options are varied—
-    interest in dealing with the Mythos gods, even if they        one option is in Cult of the Amber Elder
-    have heard of them—just as they are not particularly          (Chapter 5, page 147). At the very least, you can
-    interested in dealing with Judeo-Christian/goetic             keep your investigators guessing!
-    “devils.” The Golden Dawn is primarily about                     More on the Hermetic Order of the Golden Dawn
-    spiritual self-improvement for them, and they                 is in the Cthulhu by Gaslight: Investigators’ Guide
-    assume that the Mythos gods are abstract astral/              (pages 157–164), and their key personalities have
-    spiritual entities (or elsewise avatars of human              game profiles in Chapter 4: Notable Victorians
-    deities) and not an immediate or physical threat to           (page 111).
-    the world, any more than Apep or Beelzebub is.
+Other effects produced by mediums included the production of ectoplasm (a glowing, gauze-like substance produced by the interaction of spirits during the medium’s trance, often appearing from the mouth or ears of the medium’s body), lights, glowing limbs, and musical instruments that played themselves. It is also extremely common to tie up the medium in a “cabinet,” which may simply be an adjoining room, and the sitters sing hymns until the cabinet produces various floating lights, musical noises, glowing faces, and suchlike. When the lights go up, the medium is still bound hand and foot. What possible explanation can there be but the supernatural? It is up to the Keeper whether a spiritualist holds real power, is a fraudster, or just self-deluded. Everything in the list above can be faked. The methods used by a fake medium depend on the circumstances. In their own rooms, they can use any props available to stage magicians—hidden wires, noise-makers, wax hands for that sepulchral touch, prop furniture that allows a tethered medium to move around in the dark, even fake walls hiding confederates. Some mediums are practiced escapologists.
 
-                                                 CHAPTER 2
+## Occult Secrets
+& THE GOLDEN DAWN
 
-• Tell of a future event (possibly a warning) in a                aid sought from wealthy members. It is also not
-  suitably vague manner.                                          particularly expensive in comparison to most London
-• Indicate the vague location of an object of desire (a           clubs: 10s upon first joining, and 2s/6d annually,
-  tome, artifact, etc.).                                          along with the cost of robes and pamphlets. The
-                                                                  organization provides a network of “interesting”
-                                                                  personal contacts, plus teaching in the Occult skill
-                                                                  and some esoteric abilities. And it may, at the Keeper’s
-USING THE HERMETIC ORDER                                          discretion, provide actual magical teaching.
-                                                                     Remember that many of the Order’s members are
-OF THE GOLDEN DAWN                                                highly regarded members of society and are sensitive
-So, your investigators want to join the Golden Dawn?              to the risk of scandal and exposure. So, while individual
-That is not a bad idea for an extended campaign. At               members may have some Cthulhu Mythos knowledge
-the very least, it provides an investigator-friendly              and experience, the Order itself keeps a low profile.
-organization where new plot hooks may surface,                       Access to its influential members (both in terms of
-replacement investigators be found, and financial                 the occult and wider society) could be of great use to
+They may have an assistant (or several) in on the deception, manipulating props, acting as the ghosts, or just distracting clients. Fraudulent mediums make “ectoplasm” by swallowing fine muslin and then regurgitating it at the right moment. Strategically placed phosphorous creates luminescent effects, and it is easily extracted from match-heads. NPC mediums should have high skill values in Sleight of Hand, Psychology, and Fast Talk, the better to wriggle out of ropes and improvise pronouncements from beyond the grave. Of course, sooner or later an investigator group is likely to run across a séance where the phenomena are not entirely mundane—this is Call of Cthulhu after all. Once the way is open, or the call put out by the medium, a wide range of beings from other dimensions may manifest, including the dead, the denizens of the Astral Plane, interdimensional intelligences,
 
-                                            NEOPHYTE INITIATION
-    It is not recommended that investigators are run,             of the Order. To prosecute with zeal and study the
-    in game, through a historical initiation rite to the          occult sciences. To observe the above under the awful
-    various grades. Golden Dawn ritual symbology is               penalty of submitting myself to a deadly and hostile
-    complex, dense, un-intuitive, and quite honestly              current of will set in motion by the chiefs of the Order,
-    not as entertaining as a normal game session. The             by which I should fall slain or paralyzed without
-    Neophyte Initiation summary follows:                          visible weapon, as if blasted by the lightning flash.
-       The candidate wears a black robe, bound with a
-    triple cord that represents the restrictions of Nature           They only get a few glimpses of the hall from
-    that are shortly to be removed, and a blindfold               under the blindfold and are threatened briefly by
-    representing their ignorance.                                 the three members of a Dark Triad. Eventually, after
-       An officiant leads them into a large hall in which         many consecrations and promises, the officiants
-    various members of the Order are waiting in positions         utter the words, “Child of Earth! Long hast thou
-    symbolizing spheres on the Kabbalistic tree of life.          dwelt in darkness! Quit the night, and seek the day!”
-    Each member has a ritual function, representing a             and remove the blindfolds. The Supernal Triad
-    god or an occult concept. The candidate, addressed            declares, “Frater/Soror <name>, we receive thee into
-    as “Child of Earth,” progresses from node to node,            the Order of the Golden Dawn!”
-    led by “Anubis of the East.” The repeated challenges             The leadership presents the badge of the grade,
-    by the “Anubis of the West” or “Kerux,” necessitate           and then instructs them on the symbolism of the
-    purification by goddesses wielding water and                  grade. Finally, the Kerux conducts the Neophyte to
-    fire before further progress can take place. The              a table and gives them a bottle of liquid, telling them
-    candidate receives their motto, kneels before three           to pour a few drops on the plate before them. As
-    Adepts representing the Supernal Triad, and makes             they do so, the solution changes to a blood color,
-    a pledge which follows (in part):                             and the Kerux says, “As this pure, colorless, and
-                                                                  limpid fluid is changed into the semblance of blood,
-      To keep secret the Order, its name, and the names           so mayest thou change and perish, if thou betrayest
-    of the members, as well as the proceedings which              thine oath of secrecy of this Order, by word or deed!”
-    take place at its meetings. To maintain kindly and               A brief closing ceremony follows.
-    benevolent relation with all the Fraters and Sorors
+It is your decision as Keeper as to how much actual Mythos magic the Golden Dawn has available, and how much knowledge its NPC members have of the Mythos. You are free to rule that Hermetic Magic is just nonsense, and that the Golden Dawn simply consists of self-deluding though harmless middle-class dabblers on the fringes of the true, unspeakably awful, occult reality. It may be that the Order’s members do know some “real” magic but only Folk magic (see The Grand Grimoire of Cthulhu Mythos Magic for more on that). This chapter, however, presumes that Hermetic magic does have real in-game effects, though not overly powerful ones. It also assumes that most members, including Adepts, have no particular interest in dealing with the Mythos gods, even if they have heard of them—just as they are not particularly interested in dealing with Judeo-Christian/goetic “devils.” The Golden Dawn is primarily about spiritual self-improvement for them, and they assume that the Mythos gods are abstract astral/ spiritual entities (or elsewise avatars of human deities) and not an immediate or physical threat to the world, any more than Apep or Beelzebub is.
 
-                                      OCCULT SECRETS
-                                    & THE GOLDEN DAWN
+inhabitants of past ages, secondary personalities, and malign Mythos entities.
 
-investigators from time to time, but temper this with           is in Scots Gaelic), which other members of the society
+RULES FOR A SÉANCE
 
-                                                                                                                            Neophyte Initiation
-the turbulent history of the Golden Dawn. It may well           will use in place of their real name.
-be that at the time of the investigators’ greatest need,           The First, or Outer Order, consists of Neophyte
-the Golden Dawn may be facing exposure or going                 and four degrees, or grades, as follows, awarded by
-through one of its many schisms. If they pick a side, it        examination:
-may have an impact on their future interactions with
-other members.                                                   • Neophyte (0=0)
-                                                                 • Zelator (1=10)
-                                                                 • Theoricus (2=9)
-JOINING THE ORDER                                                • Practicus (3=8)
-Investigators interested in joining the Order must               • Philosophus (4=7)
-demonstrate a sincere interest in the occult and have            • Portal Stage
-an introduction to the Order from another member.
-   Some members want to learn everything the Order                 The numbers after the degree titles are of
-can teach them, from Enochian to Alchemy. They study            Kabbalistic meaning, each number representing one
-hard and rise through the grades. A focused person              of the ten spheres (Sephiroth) of the Hebrew tree of
-could complete the First Order grades in between                life, as well as a divine name of God in Hebrew, an
-one and two years of dedicated study, although                  archangel, an order of angels, a color, and an element.
-other employment would slow that considerably.                  The 1=10 grade (Zelator), for example, ties to the
-Other members love the pomp and mysticism of the                element Earth (1) and the Divine (10), signifying that
-ceremonies, the dressing up in robes, and become fine           the ritualist dwells in the earthly realm but aspires to
-ritualists, but don’t rise in grade. But to get the most        the divine. At the other end of the scale, for the Secret
-out of the Golden Dawn, investigators should neglect            Masters, the Ipsissimus (10=1) is the peak of occult
-neither the academic learning nor the ceremonialism.            mastery and dwells in the divine realm.
-   Initiates must sign a pledge of silence about what              The Second, or Inner Order, also known as the Order
-they learn within the Order. They must also create              of the Rose of Ruby and the Cross of Gold, consists of
-their own motto (usually in Latin, although Mathers‘            three further degrees. Members of the Inner Order
+If the investigators wish to engage a “real” psychic for a sitting, or an investigator wishes to try, use half POW (or Pulp Cthulhu Medium skill) to determine how successful the medium is in contacting the “other side.” Each session of mediumship costs 1D10 magic points and lasts as long as the Keeper desires. With success, the medium falls into a trance state and may, at the Keeper’s discretion, summon the presence of a deceased person or another entity, and thereby do one or more of the following:
 
-                                         OCCULT SECRETS
-                                       & THE GOLDEN DAWN
+- Answer questions. • Relate a message.
 
-                                                 THE ASTRAL PLANE
-Working on the Astral Plane is extremely                                likely to draw the attention of these parasites.
-important in Golden Dawn practice. The                                • The Astral Plane has no set geography.
-evocation of a god, the binding of devils (as in                      • The Astral Plane has a similar geography to
-the Abramelin Ritual, page 63), the raising of                          the material world, in that at least some of the
-cones of power, and other similar tasks normally                        same landmarks are visible in both.
-take place in the Astral rather than the mundane                      • You can travel swiftly via the Astral Plane to
-world—i.e., an outside observer would see nothing                       spy on anywhere in the material world, but the
-supernatural and might very well claim that the                         view is not always terribly clear.
-magical practitioner is hallucinating, imagining                      • The Astral Plane is described as “misty,”
-things…or pretending. The difference might not                          “shadowy,” “luminous,” “dark,” or “fluid.”
-always be terribly clear to the practitioner either.                  • Astral bodies of the living remain attached
-  The existence of the Astral Plane has an                              to their material bodies by a cord (sometimes
-abundance of attestations from mystics, yogis,                          described as “silver”), and, if severed, it is near-
-and spiritual philosophers, but incontrovertible                        impossible to find one’s way back.
-facts are few. The following claims (some                             • Astral projection leaves the empty material
-contradictory) are among the more common:                               body open to possession by other entities.
+## The Truth About The Golden Dawn
 
- • The Astral Plane underlies material reality and                       The Astral Plane has its own fauna; it is also
-   occupies the same space, but the denizens of                       a place where one may encounter entities who
-   the two do not normally interact.                                  are just “passing through.” “Gods” and “devils”
- • The Astral Plane is the corridor between Life                      may be there, but the Order teaches that they are
-   and the Afterlife, crossed by the soul on the                      not so much individual personalities as forms
-   way to being born, and after death. It is full                     or emanations of the impersonal, indefinable,
-   of ghosts.                                                         unknowable, un-acting Supreme Cause or
- • The Astral Plane is the Catholic realm of Limbo.                   Light, as comprehended through the wisdom of
- • The Astral Plane is the Celestial Realm above                      the ancients—through which the occultist can
-   the terrestrial Earth, wherein reside the                          encounter, embody, and ascend to unity with that
-   Planetary Intelligences and Spirits.                               ultimate godhead.
- • You can visit the Astral Plane consciously                            Ra “exists” not because he made the world, but
-   through astral projection, shamanic journeying,                    because Ancient Egyptians gave symbolic shape
-   meditation and mantra, near-death experience,                      to the divine power of creation (and by “exists”
+As Keeper, you are free to spin things differently, and for Pulp Cthulhu games, that is an excellent option; make heavy-hitting spells available to occultists, if you like. Maybe the Golden Dawn secretly devotes itself to combating the Mythos, and the Adepts are out every weekend closing Gates and combating insane sorcerers. Or, alternatively, perhaps one of the Adept cliques secretly worships Yog-Sothoth or some similar entity—Mathers and Farr both have gathered loyal circles, and Crowley is just begging to become a Call of Cthulhu antagonist of some form. In such cases, the investigators may find they have stumbled into a hornets’ nest of betrayal and cosmic evil. The options are varied— one option is in Cult of the Amber Elder (Chapter 5, page 147). At the very least, you can keep your investigators guessing! More on the Hermetic Order of the Golden Dawn is in the Cthulhu by Gaslight: Investigators’ Guide (pages 157–164), and their key personalities have game profiles in Chapter 4: Notable Victorians (page 111).
 
-                                                                                                                               Previous page: The Astral Plane
-   lucid dreaming, or other means. It is only the                     the Order means “can be magically evoked”—
-   conscious self/soul that ventures forth this way,                  it is not at all clear that Ra has any personal
-   leaving the material body (still alive) behind.                    consciousness or active life beyond that). Golden
- • The Astral Plane’s population consists of gods,                    Dawn occultism is not pagan worship.
-   angels, spirits, or other higher beings, including                    In Cthulhu Mythos terms, one may draw an
-   the Secret Chiefs of the Golden Dawn.                              unpleasant comparison between the underlying,
- • The Astral Plane’s population consists of                          personality-less Ain Soph, or Unknowable God,
-   monsters that devour unwary souls.                                 of whom the universe is the living body, and
- • Astral entities can fasten or feed upon                            Azathoth, the mindless center of the universe.
-   living people in the Material World—causing                        Or between the ten spheres of the Sephiroth,
-   p e r so n a l i t y c h a nge s, phys ic a l m a l a i se,        those divine emanations that encompass all of
-   melancholy, obsession, emotional problems, and                     existence and time, and Yog-Sothoth the one-in-
-   insanity. Magical practitioners are particularly                   all and all-in-one. But these are deep mystical
+- Tell of a future event (possibly a warning) in a suitably vague manner. • Indicate the vague location of an object of desire (a tome, artifact, etc.).
 
-                                               CHAPTER 2
+## Using The Hermetic Order
+## Of The Golden Dawn
 
-                                        THE ASTRAL PLANE, CONT.
-      waters and are left for the Keeper to explore            find they are unable to break free from their
-      or to avoid. This side of things is very much up         trance may become trapped for eternity,
-      to the Keeper’s interpretation.                          changed, or be devoured.
-        It is certainly possible, in theory, for                  The Golden Dawn underemphasizes the
-      investigators to evoke Bast or other gods of the         dangers of the Astral Plane to members of the
-      Earth (or the Dreamlands) and meet them on               Outer Order. They encourage solo exploration
-      the Astral Plane. Occultists would be beyond             and advise that the Pentagram of Protection
-      foolish to try to travel astrally to R’lyeh,             is normally sufficient, but if something
-      Carcosa, or the Court of Azathoth, although              unpleasant or hostile crosses their path, the
-      that sort of out-of-body experience sometimes            occultist needs only keep their distance or
-      occurs in Mythos fiction. Some have reported             wake voluntarily from their trance to escape.
-      that the Court of Azathoth exerts a kind of              This isn’t bad advice, as far as it goes…but it
-      “gravitational pull” on astral travelers that            really isn’t comprehensive.
-      venture too far out into space. Travelers who
+So, your investigators want to join the Golden Dawn? That is not a bad idea for an extended campaign. At the very least, it provides an investigator-friendly organization where new plot hooks may surface, replacement investigators be found, and financial
 
-teach initiates in the Outer Order, determine which            THE OUTER ORDER
-candidates can join the Order, and issue warrants to           The First, or Outer, Order of the Golden Dawn is a
-create new temples. Until 1892, only Mathers, Westcott,        university of esoteric knowledge. While its initiates
-and Woodman are members of the Inner Order.                    learn a limited protection spell at initiation, no further
-                                                               practical magic instruction occurs until the Portal Stage,
- • Adeptus Minor (5=6)                                         which is not strictly a grade but a period of preparation
- • Adeptus Major (6=5)                                         that readies the initiate for the Inner Circle.
- • Adeptus Exemptus (7=4)                                        Upon initiation, an investigator Neophyte embarks
-                                                               upon a steep learning curve in the Hermetic Ritual
- These grades expand in 1894 to replace Adeptus                skill (base chance 01%), which should be marked
-Minor with:                                                    upon their character sheet, as well as being taught
-                                                               the spell, Pentagram of Protection—see Hermetic
- • Zelator Adeptus Minor (5=6)                                 Skills, page 51.
- • Theoricus Adeptus Minor (5=6)                                 At Zelator (1=10) grade, the investigator learns
- • Practicus Adeptus Minor (5=6)                               the techniques of the Astral Projection skill (base
-                                                               chance POW divided by 10), and at least one method
- Finally, there are the three degrees of the Secret            of Divination (base chance 00%). Then they practice
-Masters, these being:                                          these skills in their own time. The Order considers the
-                                                               Pentagram of Protection both necessary and sufficient
- • Magister Templi (8=3)                                       for any unpleasantness they may encounter on the
- • Magus (9=2)                                                 Astral Plane.
- • Ipsissimus (10=1)                                             The “skills at graduation” in Table 3: Outer Order
-                                                               Accomplishments are minimums, granted by study if
-  However, no student has ever achieved these degrees.         the investigator is not already at that level or higher.
-The current holders exist only on the Astral Plane.            Furthermore, the level of knowledge is not cumulative
-                                                               with any existing skill on initiation. Therefore, an
-                                                               initiate with a base Occult skill of 5% will graduate as
-                                                               a Neophyte with an Occult skill of 10%. If an initiate
+## Neophyte Initiation
 
-                                                                          OCCULT SECRETS
-                                                                        & THE GOLDEN DAWN
+It is not recommended that investigators are run, in game, through a historical initiation rite to the various grades. Golden Dawn ritual symbology is complex, dense, un-intuitive, and quite honestly not as entertaining as a normal game session. The Neophyte Initiation summary follows: The candidate wears a black robe, bound with a triple cord that represents the restrictions of Nature that are shortly to be removed, and a blindfold representing their ignorance. An officiant leads them into a large hall in which various members of the Order are waiting in positions symbolizing spheres on the Kabbalistic tree of life. Each member has a ritual function, representing a god or an occult concept. The candidate, addressed as “Child of Earth,” progresses from node to node, led by “Anubis of the East.” The repeated challenges by the “Anubis of the West” or “Kerux,” necessitate purification by goddesses wielding water and fire before further progress can take place. The candidate receives their motto, kneels before three Adepts representing the Supernal Triad, and makes a pledge which follows (in part):
 
-                                                                                                     there is some certainty that upon graduation from
-                                                                                                     each grade, students have mastered each element to
-                                                                                                     the appropriate degree. Learning a new spell takes
-                                                                                                     1D8 days with one-to-one tuition and costs no Sanity,
-                                                                                                     though casting the spell usually does, depending on
-                                                                                                     the individual spell description.
-                                                                                                       As with all spell learning, the first time the magician
-                                                                                                     casts a new spell, they must make a Hard POW roll to
-                                                                                                     succeed. Failure means nothing happens (but magic
-                                                                                                     points are expended). Casters may push the casting
-                                                                                                     roll, if necessary; on a pushed attempt, the spell always
-                                                                                has 25%              works, but a failed roll means that the casting has dire
-                                                                                Occult skill         side effects. If the occultist opts not to push this roll,
+To keep secret the Order, its name, and the names of the members, as well as the proceedings which take place at its meetings. To maintain kindly and benevolent relation with all the Fraters and Sorors
+
+aid sought from wealthy members. It is also not particularly expensive in comparison to most London clubs: 10s upon first joining, and 2s/6d annually, along with the cost of robes and pamphlets. The organization provides a network of “interesting” personal contacts, plus teaching in the Occult skill and some esoteric abilities. And it may, at the Keeper’s discretion, provide actual magical teaching. Remember that many of the Order’s members are highly regarded members of society and are sensitive to the risk of scandal and exposure. So, while individual members may have some Cthulhu Mythos knowledge and experience, the Order itself keeps a low profile. Access to its influential members (both in terms of the occult and wider society) could be of great use to
+
+of the Order. To prosecute with zeal and study the occult sciences. To observe the above under the awful penalty of submitting myself to a deadly and hostile current of will set in motion by the chiefs of the Order, by which I should fall slain or paralyzed without visible weapon, as if blasted by the lightning flash.
+
+They only get a few glimpses of the hall from under the blindfold and are threatened briefly by the three members of a Dark Triad. Eventually, after many consecrations and promises, the officiants utter the words, “Child of Earth! Long hast thou dwelt in darkness! Quit the night, and seek the day!” and remove the blindfolds. The Supernal Triad declares, “Frater/Soror <name>, we receive thee into the Order of the Golden Dawn!” The leadership presents the badge of the grade, and then instructs them on the symbolism of the grade. Finally, the Kerux conducts the Neophyte to a table and gives them a bottle of liquid, telling them to pour a few drops on the plate before them. As they do so, the solution changes to a blood color, and the Kerux says, “As this pure, colorless, and limpid fluid is changed into the semblance of blood, so mayest thou change and perish, if thou betrayest thine oath of secrecy of this Order, by word or deed!” A brief closing ceremony follows.
+
+## Occult Secrets
+& THE GOLDEN DAWN
+
+investigators from time to time, but temper this with the turbulent history of the Golden Dawn. It may well be that at the time of the investigators’ greatest need, the Golden Dawn may be facing exposure or going through one of its many schisms. If they pick a side, it may have an impact on their future interactions with other members.
+
+## Joining The Order
+
+Investigators interested in joining the Order must demonstrate a sincere interest in the occult and have an introduction to the Order from another member. Some members want to learn everything the Order can teach them, from Enochian to Alchemy. They study hard and rise through the grades. A focused person could complete the First Order grades in between one and two years of dedicated study, although other employment would slow that considerably. Other members love the pomp and mysticism of the ceremonies, the dressing up in robes, and become fine ritualists, but don’t rise in grade. But to get the most out of the Golden Dawn, investigators should neglect neither the academic learning nor the ceremonialism. Initiates must sign a pledge of silence about what they learn within the Order. They must also create their own motto (usually in Latin, although Mathers‘
+
+is in Scots Gaelic), which other members of the society will use in place of their real name. The First, or Outer Order, consists of Neophyte and four degrees, or grades, as follows, awarded by examination:
+
+Neophyte Initiation
+
+- Neophyte (0=0) • Zelator (1=10) • Theoricus (2=9) • Practicus (3=8) • Philosophus (4=7) • Portal Stage
+
+The numbers after the degree titles are of Kabbalistic meaning, each number representing one of the ten spheres (Sephiroth) of the Hebrew tree of life, as well as a divine name of God in Hebrew, an archangel, an order of angels, a color, and an element. The 1=10 grade (Zelator), for example, ties to the element Earth (1) and the Divine (10), signifying that the ritualist dwells in the earthly realm but aspires to the divine. At the other end of the scale, for the Secret Masters, the Ipsissimus (10=1) is the peak of occult mastery and dwells in the divine realm. The Second, or Inner Order, also known as the Order of the Rose of Ruby and the Cross of Gold, consists of three further degrees. Members of the Inner Order
+
+## Occult Secrets
+& THE GOLDEN DAWN
+
+Working on the Astral Plane is extremely important in Golden Dawn practice. The evocation of a god, the binding of devils (as in the Abramelin Ritual, page 63), the raising of cones of power, and other similar tasks normally take place in the Astral rather than the mundane world—i.e., an outside observer would see nothing supernatural and might very well claim that the magical practitioner is hallucinating, imagining things…or pretending. The difference might not always be terribly clear to the practitioner either. The existence of the Astral Plane has an abundance of attestations from mystics, yogis, and spiritual philosophers, but incontrovertible facts are few. The following claims (some contradictory) are among the more common:
+
+- The Astral Plane underlies material reality and occupies the same space, but the denizens of the two do not normally interact. • The Astral Plane is the corridor between Life and the Afterlife, crossed by the soul on the way to being born, and after death. It is full of ghosts. • The Astral Plane is the Catholic realm of Limbo. • The Astral Plane is the Celestial Realm above the terrestrial Earth, wherein reside the Planetary Intelligences and Spirits. • You can visit the Astral Plane consciously through astral projection, shamanic journeying, meditation and mantra, near-death experience, lucid dreaming, or other means. It is only the conscious self/soul that ventures forth this way, leaving the material body (still alive) behind. • The Astral Plane’s population consists of gods, angels, spirits, or other higher beings, including the Secret Chiefs of the Golden Dawn. • The Astral Plane’s population consists of monsters that devour unwary souls. • Astral entities can fasten or feed upon living people in the Material World—causing personality changes, physical malaise, melancholy, obsession, emotional problems, and insanity. Magical practitioners are particularly
+
+## The Astral Plane
+
+likely to draw the attention of these parasites. • The Astral Plane has no set geography. • The Astral Plane has a similar geography to the material world, in that at least some of the same landmarks are visible in both. • You can travel swiftly via the Astral Plane to spy on anywhere in the material world, but the view is not always terribly clear. • The Astral Plane is described as “misty,” “shadowy,” “luminous,” “dark,” or “fluid.” • Astral bodies of the living remain attached to their material bodies by a cord (sometimes described as “silver”), and, if severed, it is near- impossible to find one’s way back. • Astral projection leaves the empty material body open to possession by other entities.
+
+The Astral Plane has its own fauna; it is also a place where one may encounter entities who are just “passing through.” “Gods” and “devils” may be there, but the Order teaches that they are not so much individual personalities as forms or emanations of the impersonal, indefinable, unknowable, un-acting Supreme Cause or Light, as comprehended through the wisdom of the ancients—through which the occultist can encounter, embody, and ascend to unity with that ultimate godhead. Ra “exists” not because he made the world, but because Ancient Egyptians gave symbolic shape to the divine power of creation (and by “exists” the Order means “can be magically evoked”— it is not at all clear that Ra has any personal consciousness or active life beyond that). Golden Dawn occultism is not pagan worship. In Cthulhu Mythos terms, one may draw an unpleasant comparison between the underlying, personality-less Ain Soph, or Unknowable God, of whom the universe is the living body, and Azathoth, the mindless center of the universe. Or between the ten spheres of the Sephiroth, those divine emanations that encompass all of existence and time, and Yog-Sothoth the one-in- all and all-in-one. But these are deep mystical
+
+## The Astral Plane, Cont.
+
+waters and are left for the Keeper to explore or to avoid. This side of things is very much up to the Keeper’s interpretation. It is certainly possible, in theory, for investigators to evoke Bast or other gods of the Earth (or the Dreamlands) and meet them on the Astral Plane. Occultists would be beyond foolish to try to travel astrally to R’lyeh, Carcosa, or the Court of Azathoth, although that sort of out-of-body experience sometimes occurs in Mythos fiction. Some have reported that the Court of Azathoth exerts a kind of “gravitational pull” on astral travelers that venture too far out into space. Travelers who
+
+teach initiates in the Outer Order, determine which candidates can join the Order, and issue warrants to create new temples. Until 1892, only Mathers, Westcott, and Woodman are members of the Inner Order.
+
+- Adeptus Minor (5=6) • Adeptus Major (6=5) • Adeptus Exemptus (7=4)
+
+These grades expand in 1894 to replace Adeptus Minor with:
+
+- Zelator Adeptus Minor (5=6) • Theoricus Adeptus Minor (5=6) • Practicus Adeptus Minor (5=6)
+
+Finally, there are the three degrees of the Secret Masters, these being:
+
+- Magister Templi (8=3) • Magus (9=2) • Ipsissimus (10=1)
+
+However, no student has ever achieved these degrees. The current holders exist only on the Astral Plane.
+
+find they are unable to break free from their trance may become trapped for eternity, changed, or be devoured. The Golden Dawn underemphasizes the dangers of the Astral Plane to members of the Outer Order. They encourage solo exploration and advise that the Pentagram of Protection is normally sufficient, but if something unpleasant or hostile crosses their path, the occultist needs only keep their distance or wake voluntarily from their trance to escape. This isn’t bad advice, as far as it goes…but it really isn’t comprehensive.
+
+## The Outer Order
+
+The First, or Outer, Order of the Golden Dawn is a university of esoteric knowledge. While its initiates learn a limited protection spell at initiation, no further practical magic instruction occurs until the Portal Stage, which is not strictly a grade but a period of preparation that readies the initiate for the Inner Circle. Upon initiation, an investigator Neophyte embarks upon a steep learning curve in the Hermetic Ritual skill (base chance 01%), which should be marked upon their character sheet, as well as being taught the spell, Pentagram of Protection—see Hermetic Skills, page 51. At Zelator (1=10) grade, the investigator learns the techniques of the Astral Projection skill (base chance POW divided by 10), and at least one method of Divination (base chance 00%). Then they practice these skills in their own time. The Order considers the Pentagram of Protection both necessary and sufficient for any unpleasantness they may encounter on the Astral Plane. The “skills at graduation” in Table 3: Outer Order Accomplishments are minimums, granted by study if the investigator is not already at that level or higher. Furthermore, the level of knowledge is not cumulative with any existing skill on initiation. Therefore, an initiate with a base Occult skill of 5% will graduate as a Neophyte with an Occult skill of 10%. If an initiate
+
+## Occult Secrets
+& THE GOLDEN DAWN
+
+has 25% Occult skill a l r e a d y, they must still pass through all the grades, but they will not increase their Occult Skill until graduating as a Theoricus. This could well prove frustrating for more knowledgeable investigators—as it was for the young Crowley, who was less than complimentary about the teachings and membership of the Golden Dawn and left the order convinced he had learned nothing from them. The Golden Dawn encourages independent study, so it is possible to increase the Occult skill in the usual way. A Neophyte with an Occult skill of 10% may check that skill during an investigation and increase it to 14%, but graduation to Zelator will still only raise their Occult skill to 20%. The same goes for the granting of the other skills, such as basic Hebrew script and vocabulary—it is not cumulative with existing knowledge of Hebrew. Likewise, the Hermetic Ritual skill rises at each graduation, unless the investigator’s skill already exceeds this amount, in which case the grade increases, but the investigator does not gain an additional Hermetic Ritual.
+
 Rose Cross of the Golden Dawn
 
-                                                                               a l r e a d y,        they must relearn the spell from scratch (undergoing
-                                                                   they must still pass              another 1D8 days of study).
-                                                                      through all the                  Note that depending on the year, Inner Order
-                                                                      grades, but they               accomplishments vary, as per Table 4 (page 53) for the
-                                                                      will not increase              years 1888–1893 and Table 5 (page 53) for 1894 onward.
-                                                                     their Occult Skill
-                                                                 until graduating as a
-                                                               Theoricus. This could
-                                well prove frustrating for more knowledgeable                        HERMETIC SKILLS
-                                investigators—as it was for the young Crowley, who
-                                was less than complimentary about the teachings and                  (OPTIONAL)
-                                membership of the Golden Dawn and left the order                     These skills are optional. They focus on dealing with
-                                convinced he had learned nothing from them.                          the Astral Plane. If you feel they don’t fit into your
-                                  The Golden Dawn encourages independent study,                      campaign, leave them out. Two are POW-based, because
-                                so it is possible to increase the Occult skill in the usual          they rely on semi-mystical insight and magical talent.
-                                way. A Neophyte with an Occult skill of 10% may check
-                                that skill during an investigation and increase it to                HERMETIC RITUAL (BASE: 01%*)
-                                14%, but graduation to Zelator will still only raise their           *After Neophyte initiation.
-                                Occult skill to 20%. The same goes for the granting
-                                of the other skills, such as basic Hebrew script                     Represents a facility at performing the elaborate
-                                and vocabulary—it is not cumulative with existing                    rites of the Hermetic Order of the Golden Dawn. It is
-                                knowledge of Hebrew. Likewise, the Hermetic Ritual                   not simply academic knowledge, and this skill does
-                                skill rises at each graduation, unless the investigator’s            not increase through book learning, only through
-                                skill already exceeds this amount, in which case the                 participation. It includes the ability to remember all
-                                grade increases, but the investigator does not gain an               the correct movements and words, an understanding
-                                additional Hermetic Ritual.                                          of the symbolism involved, the mental discipline
-                                                                                                     to hold exactly the right imagery and attitudes in
-                                                                                                     mind without distraction, a physical fluidity with the
-                                THE INNER ORDER                                                      gestures and actions, and the ability to intone the
-                                Practical magic is an important part of the curriculum               magical words with the right emphasis and drama.
-                                for Adepts in the Second, or Inner, Order. Adepts                       After every group ritual performed alongside more
-                                learn an enhanced protection spell at initiation,                    senior members of the Golden Dawn, make a Hermetic
-                                known as the Hexagram Ritual (and other spells, at                   Ritual roll. Success means learning has taken place,
-                                the Keeper’s discretion).                                            and a skill check can take place. This means that those
-                                  The skills and abilities of the Inner Order do not                 who participate zealously in rituals can advance in
-                                employ the same educational methods as learning                      the Hermetic Ritual skill far faster than the minimum
-                                spells from a Mythos tome. They do not result from                   grade skills in the accomplishment tables nearby.
-                                solitary hours spent over a book but rather being in                 Ritualists may push rolls, but failure means that the
-                                a place of education, with a curriculum designed to                  ritual is ruined (dropped a chalice, spoken the wrong
-                                accommodate failures as well as success. As such,                    lines, and so on); consequences range from utter
+## The Inner Order
 
-                                                   CHAPTER 2
+Practical magic is an important part of the curriculum for Adepts in the Second, or Inner, Order. Adepts learn an enhanced protection spell at initiation, known as the Hexagram Ritual (and other spells, at the Keeper’s discretion). The skills and abilities of the Inner Order do not employ the same educational methods as learning spells from a Mythos tome. They do not result from solitary hours spent over a book but rather being in a place of education, with a curriculum designed to accommodate failures as well as success. As such,
 
-                                   TABLE 3: OUTER ORDER ACCOMPLISHMENTS
-                                                               Hermetic
-                            Study      Occult Skill at
-           Grade                                             Ritual Skill at          Other Skills at Graduation
-                            Time*       Graduation
-                                                              Graduation
-                                                                                   Skill: Hebrew (1%)
-      Neophyte 0=0            16             10%                     2%
-                                                                                   Spell: Pentagram of Protection
+there is some certainty that upon graduation from each grade, students have mastered each element to the appropriate degree. Learning a new spell takes 1D8 days with one-to-one tuition and costs no Sanity, though casting the spell usually does, depending on the individual spell description. As with all spell learning, the first time the magician casts a new spell, they must make a Hard POW roll to succeed. Failure means nothing happens (but magic points are expended). Casters may push the casting roll, if necessary; on a pushed attempt, the spell always works, but a failed roll means that the casting has dire side effects. If the occultist opts not to push this roll, they must relearn the spell from scratch (undergoing another 1D8 days of study). Note that depending on the year, Inner Order accomplishments vary, as per Table 4 (page 53) for the years 1888–1893 and Table 5 (page 53) for 1894 onward.
 
-                                                                                   Skill: Astral Projection (POW/10)
-       Zelator 1=10           30             20%                     3%
-                                                                                   Skill: Divination (1%)
+## Hermetic Skills
+(OPTIONAL)
 
-     Theoricus 2=9            30             30%                     5%            Skill: Divination (5%)
-      Practicus 3=8           30             40%                     7%            Skill: Divination (10%)
+These skills are optional. They focus on dealing with the Astral Plane. If you feel they don’t fit into your campaign, leave them out. Two are POW-based, because they rely on semi-mystical insight and magical talent.
 
-    Philosophus 4=7           30             50%                     9%            Skill: Hebrew (5%)
+HERMETIC RITUAL (BASE: 01%*) *After Neophyte initiation.
 
-           Portal             16             55%                     10%           Spell: Restorative Meditation
+Represents a facility at performing the elaborate rites of the Hermetic Order of the Golden Dawn. It is not simply academic knowledge, and this skill does not increase through book learning, only through participation. It includes the ability to remember all the correct movements and words, an understanding of the symbolism involved, the mental discipline to hold exactly the right imagery and attitudes in mind without distraction, a physical fluidity with the gestures and actions, and the ability to intone the magical words with the right emphasis and drama. After every group ritual performed alongside more senior members of the Golden Dawn, make a Hermetic Ritual roll. Success means learning has taken place, and a skill check can take place. This means that those who participate zealously in rituals can advance in the Hermetic Ritual skill far faster than the minimum grade skills in the accomplishment tables nearby. Ritualists may push rolls, but failure means that the ritual is ruined (dropped a chalice, spoken the wrong lines, and so on); consequences range from utter
 
-  *Weeks— assuming all free time goes toward study.
+## Table 3: Outer Order Accomplishments
 
-humiliation to a backlash of magical forces, at the                  Example: Xerxes Arundell, a Theoricus Adeptus
-Keeper’s discretion.                                              Minor, is attempting to travel in astral form and see
-  If performed solo, a successful Hermetic Ritual                 what Jane Griffin is up to, since she isn’t answering his
-roll (and 2D10 minutes of ritual time in appropriate              telegrams. His POW is 45%, but he possesses base 20%
-attire with the proper wands, inscribed circles,                  Astral Projection skill because he has been slacking
-accoutrements, etc.) can have one of several effects,             on his homework. Luckily, he loves the theater of
-as appropriate to the intent of the ritualist (it cannot          rituals and has raised his Hermetic Ritual to 50%. He
-have multiple effects):                                           performs a short Hermetic Ritual and rolls 38%, which
-                                                                  is a success. His chance of success at Astral Projection
- • Adds a bonus die to an Astral Awareness, Astral                increases significantly with the addition of a Bonus die
-   Projection, or Divination roll.                                on that roll. He rolls an 08%—an Extreme Success—so
- • Adds a bonus die to the casting roll that accompanies          the Keeper rules that he not only immediately sees Jane
-   the first-time casting of a particular spell.                  fighting a ghoul in a cellar, but can cast spells on the
- • Adds a bonus die to the first opposed POW roll                 ghoul (see Astral Combat, page 56). To the rescue!
-   made when targeting a spell against another, such
-   as a Binding or some form of mind control spell.               ASTRAL AWARENESS
-                                                                  (BASE: POW DIVIDED BY 10)
-  Ritualists can push Hermetic Ritual rolls by starting
-the ritual again from scratch. A failed pushed roll either         • Cost: 1 magic point
-causes the spell in question to have a catastrophic side
-effect, or, if it is a skill enhancement, it attracts the         It is a major goal of any Golden Dawn member’s occult
-attention of an Astral Predator or Astral Vermin                  training to develop an intuitive awareness of what is
-(pages 58 and 59 respectively).                                   happening on the Astral Plane in their vicinity. Astral
-                                                                  Awareness is the equivalent of a Spot Hidden roll,
-                                                                  but “spots” things “hidden” because they are astral.
+Grade Study Time* Occult Skill at Graduation
 
-                                        OCCULT SECRETS
-                                      & THE GOLDEN DAWN
+Theoricus 2=9 30% 5% Skill: Divination (5%)
 
-                          TABLE 4: INNER ORDER ACCOMPLISHMENTS (1888-1893)
-                                                               Hermetic
-                            Study      Occult Skill at
-          Grade                                              Ritual Skill at           Other Skills at Graduation
-                            Time*       Graduation
-                                                              Graduation
-     Adeptus Minor                                                                 Spell: Hexagram Ritual
-                              26             60%                    20%
-         5=6
+Practicus 3=8 40% 7% Skill: Divination (10%)
 
-                                                                                   Spell: Astral Exorcism
-  Adeptus Major 6=5           78             70%                    40%
-                                                                                   Spell: Bind Astral Entity
+Philosophus 4=7 50% 9% Skill: Hebrew (5%)
 
-  Adeptus Exemptus
-                              78             80%                    70%            Spell: Shrivelling
-        7=4
+- Weeks— assuming all free time goes toward study.
 
-                      TABLE 5: INNER ORDER ACCOMPLISHMENTS (1894 ONWARD)
-                                                               Hermetic
-                            Study      Occult Skill at
-          Grade                                              Ritual Skill at           Other Skills at Graduation
-                            Time*       Graduation
-                                                              Graduation
+humiliation to a backlash of magical forces, at the Keeper’s discretion. If performed solo, a successful Hermetic Ritual roll (and 2D10 minutes of ritual time in appropriate attire with the proper wands, inscribed circles, accoutrements, etc.) can have one of several effects, as appropriate to the intent of the ritualist (it cannot have multiple effects):
 
-    Zelator Adeptus
-                              26             60%                    20%            Spell: Hexagram Ritual
-      Minor 5=6
+- Adds a bonus die to an Astral Awareness, Astral Projection, or Divination roll. • Adds a bonus die to the casting roll that accompanies the first-time casting of a particular spell. • Adds a bonus die to the first opposed POW roll made when targeting a spell against another, such as a Binding or some form of mind control spell.
 
-  Theoricus Adeptus                                                                Spell: Astral Exorcism
-                              26             65%                    25%
-     Minor 5=6                                                                     Spell: Bind Astral Entity
+Ritualists can push Hermetic Ritual rolls by starting the ritual again from scratch. A failed pushed roll either causes the spell in question to have a catastrophic side effect, or, if it is a skill enhancement, it attracts the attention of an Astral Predator or Astral Vermin (pages 58 and 59 respectively).
 
-   Practicus Adeptus                                                               Spell: Sword of the Spirit
-                              26             75%                    30%
-      Minor 5=6                                                                    Spell: Breastplate of Righteousness
+Hermetic Ritual Skill at Graduation Other Skills at Graduation
 
-     Adeptus Major
-                              26             80%                    40%            Spell: Amulet of Astral Protection
-         6=5
+Neophyte 0=0 10% 2% Skill: Hebrew (1%) Spell: Pentagram of Protection
 
-  Adeptus Exemptus
-                              78             90%                    70%            Spell: Shrivelling
-        7=4
+Zelator 1=10 20% 3% Skill: Astral Projection (POW/10) Skill: Divination (1%)
 
- *Weeks—assuming all free time goes toward study.
+Portal 55% 10% Spell: Restorative Meditation
 
-This perception may be visual or an “impression” of               a headache, they’ll think it is the result of something astral
-a visual experience, it may be a feeling, a scent, or a           feeding upon their energies overnight, and so forth.
-sub-vocalized voice in their head that seems to speak
-another’s words. The major component is trusting                     Astral Awareness does not automatically incur a Sanity
-one’s magical intuition—which can lead to somewhat                cost, as insights granted are partial and vague, but may
-risible readings from a failed pushed roll.                       do so in some circumstances—if the occultist were to get
-                                                                  a glimpse of the Queen in Red’s true aura and nature, for
-Examples: if the magician walks into a room, and it feels         example. The Keeper may rule that an Extreme success
-cold and unwelcoming, they’ll believe that an unfriendly          in spotting an astral monster permits such a clear vision
-demonic entity is there; if they awake in the morning with        that the monster’s Sanity cost is applied.
+Example: Xerxes Arundell, a Theoricus Adeptus Minor, is attempting to travel in astral form and see what Jane Griffin is up to, since she isn’t answering his telegrams. His POW is 45%, but he possesses base 20% Astral Projection skill because he has been slacking on his homework. Luckily, he loves the theater of rituals and has raised his Hermetic Ritual to 50%. He performs a short Hermetic Ritual and rolls 38%, which is a success. His chance of success at Astral Projection increases significantly with the addition of a Bonus die on that roll. He rolls an 08%—an Extreme Success—so the Keeper rules that he not only immediately sees Jane fighting a ghoul in a cellar, but can cast spells on the ghoul (see Astral Combat, page 56). To the rescue!
 
-                                                                     CHAPTER 2
+## Astral Awareness
+(BASE: POW DIVIDED BY 10)
 
-                       Astral Awareness may also, at the Keeper’s                    can do it in their sleep without even knowing and thus
-                    discretion, include a sensitivity to the “atmosphere” of         end up in the Dreamlands.
-                    an ancient site, to ghosts, ley lines (though note that             During a successful Astral Projection trance, the
-                    this term and concept did not exist in the Victorian             occultist’s body is inert, relaxed, and appears to be
-                    era), the residual magic of a previously performed and           in a deep sleep; meanwhile, their consciousness
-                    powerful rite, or to ongoing magic, such as an active            (mind’s eye, soul, or spirit) rises out of the body and
-                    magical ward, a curse, or the “aura” of an enchanted             goes forth into the Astral Plane. From there, it may
-                    item. Astral Awareness is a prerequisite for Astral              travel at lightning speed across the world, to distant
-                    Exorcism and Bind Astral Entity spells.                          planets, or even cross over into the Dreamlands. It
-                       It is important to note that if you can see something         may seek out known locations or known people and
-                    on the Astral Plane, then it can see you. All gods—Outer,        view them through the astral veil. These dreamlike
-                    Elder, Earthly, or Dreamlands (and all entities with             visions reveal information readily observable, though
-                    POW 100 or more) have automatic Astral Awareness                 unless the skill roll is a Hard or Extreme success, the
-                    at 100%. It’s not possible to spy on such entities from          information may be fragmented, vague, or distorted
-                    the Astral Plane without being noticed and identified.           by the occultist’s own preconceptions or imagination.
-                                                                                        With an unsuccessful roll, the astral body does not
-                    ASTRAL PROJECTION                                                rise out of the material one, and no magic points are
+- Cost: 1 magic point
+
+It is a major goal of any Golden Dawn member’s occult training to develop an intuitive awareness of what is happening on the Astral Plane in their vicinity. Astral Awareness is the equivalent of a Spot Hidden roll, but “spots” things “hidden” because they are astral.
+
+## Occult Secrets
+& THE GOLDEN DAWN
+
+Grade Study Time* Occult Skill at Graduation
+
+Adeptus Minor 5=6 60% 20% Spell: Hexagram Ritual
+
+Adeptus Major 6=5 70% 40% Spell: Astral Exorcism Spell: Bind Astral Entity
+
+Adeptus Exemptus 7=4 80% 70% Spell: Shrivelling
+
+Grade Study Time* Occult Skill at Graduation
+
+Zelator Adeptus Minor 5=6 60% 20% Spell: Hexagram Ritual
+
+Theoricus Adeptus Minor 5=6 65% 25% Spell: Astral Exorcism Spell: Bind Astral Entity
+
+Adeptus Exemptus 7=4 90% 70% Spell: Shrivelling
+
+- Weeks—assuming all free time goes toward study.
+
+This perception may be visual or an “impression” of a visual experience, it may be a feeling, a scent, or a sub-vocalized voice in their head that seems to speak another’s words. The major component is trusting one’s magical intuition—which can lead to somewhat risible readings from a failed pushed roll.
+
+Examples: if the magician walks into a room, and it feels cold and unwelcoming, they’ll believe that an unfriendly demonic entity is there; if they awake in the morning with
+
+## Table 4: Inner Order Accomplishments (1888-1893)
+
+Hermetic Ritual Skill at Graduation Other Skills at Graduation
+
+## Table 5: Inner Order Accomplishments (1894 Onward)
+
+Hermetic Ritual Skill at Graduation Other Skills at Graduation
+
+Practicus Adeptus Minor 5=6 75% 30% Spell: Sword of the Spirit Spell: Breastplate of Righteousness
+
+Adeptus Major 6=5 80% 40% Spell: Amulet of Astral Protection
+
+a headache, they’ll think it is the result of something astral feeding upon their energies overnight, and so forth.
+
+Astral Awareness does not automatically incur a Sanity cost, as insights granted are partial and vague, but may do so in some circumstances—if the occultist were to get a glimpse of the Queen in Red’s true aura and nature, for example. The Keeper may rule that an Extreme success in spotting an astral monster permits such a clear vision that the monster’s Sanity cost is applied.
+
+Astral Awareness may also, at the Keeper’s discretion, include a sensitivity to the “atmosphere” of an ancient site, to ghosts, ley lines (though note that this term and concept did not exist in the Victorian era), the residual magic of a previously performed and powerful rite, or to ongoing magic, such as an active magical ward, a curse, or the “aura” of an enchanted item. Astral Awareness is a prerequisite for Astral Exorcism and Bind Astral Entity spells. It is important to note that if you can see something on the Astral Plane, then it can see you. All gods—Outer, Elder, Earthly, or Dreamlands (and all entities with POW 100 or more) have automatic Astral Awareness at 100%. It’s not possible to spy on such entities from the Astral Plane without being noticed and identified.
+
+## Astral Projection
+(BASE: POW DIVIDED BY 10) Astral Projection, or Astral Travel, is a skill, not a spell. In theory, almost anyone can perform it once taught the basic trance technique—just as (in theory) “anyone” can develop a six-pack. In practice, the grueling repetitive effort required to reach success is beyond most people. Some naturally talented folks
+
 Astral Projection
 
-                    (BASE: POW DIVIDED BY 10)                                        lost. The practitioner is likely to simply doze off. With a
-                    Astral Projection, or Astral Travel, is a skill, not a           Hard Astral Projection success, the investigator has the
-                    spell. In theory, almost anyone can perform it once              option of making themselves visible on the Material
-                    taught the basic trance technique—just as (in theory)            Plane for up to 1D10 minutes—while they can gesture
-                    “anyone” can develop a six-pack. In practice, the                to communicate, they cannot vocalize or interact
-                    grueling repetitive effort required to reach success             with material objects. With an Extreme success, the
-                    is beyond most people. Some naturally talented folks             investigator may initiate astral combat on a material
+can do it in their sleep without even knowing and thus end up in the Dreamlands. During a successful Astral Projection trance, the occultist’s body is inert, relaxed, and appears to be in a deep sleep; meanwhile, their consciousness (mind’s eye, soul, or spirit) rises out of the body and goes forth into the Astral Plane. From there, it may travel at lightning speed across the world, to distant planets, or even cross over into the Dreamlands. It may seek out known locations or known people and view them through the astral veil. These dreamlike visions reveal information readily observable, though unless the skill roll is a Hard or Extreme success, the information may be fragmented, vague, or distorted by the occultist’s own preconceptions or imagination. With an unsuccessful roll, the astral body does not rise out of the material one, and no magic points are lost. The practitioner is likely to simply doze off. With a Hard Astral Projection success, the investigator has the option of making themselves visible on the Material Plane for up to 1D10 minutes—while they can gesture to communicate, they cannot vocalize or interact with material objects. With an Extreme success, the investigator may initiate astral combat on a material
 
-                                       OCCULT SECRETS
-                                     & THE GOLDEN DAWN
+## Occult Secrets
+& THE GOLDEN DAWN
 
-entity (see Astral Combat, page 56). Practitioners               present situation, or into a probable future outcome of
-cannot push this skill roll, although they can try it            events. The future is not fixed, or at least not exactly.
-again after 1D6+2 hours following a failed attempt.              The Keeper decides the events but doesn’t control the
-   When used, the occultist experiences having a                 dice—remember, divinatory warning of investigator
-glowing, naked body made of energy or light, and may             death can just mean a close call. Skill specializations
-use that body on the Astral Plane as if it were “real”—          must develop separately for each of the main branches
-casting spells, brawling, and interacting “physically”           or paths of Divination, which are:
-with other astral travelers, although they cannot
-carry equipment or weapons. And, as noted above,                  • Astrology: divination by the position of the planets
-the occultist’s astral body cannot interact with the                compared with the subject’s time of birth.
-Material World in any way—it cannot open boxes or                 • Cartomancy: divination by a deck of cards, usually
-books, for example. Two people meeting on the Astral                the tarot.
-Plane can converse freely. Anyone under surveillance              • Dowsing: divination by rod or pendulum.
-from the Astral Plane may notice if they succeed with
-an Astral Awareness roll.                                          Astrology provides the best means of divining
-   The occultist can wake at will; the trance lasts 1D3          future events. Cartomancy provides the best means
-hours and leaves them with 1 magic point remaining.              of gaining insight into present situations. Dowsing,
-There is a lingering sense of dislocation and exhaustion.        whether in the field or over a map, provides the best
-The Sanity cost for the first successful use of this             means of finding the physical location of something
-skill is 1D4, as the occultist undergoes a permanent             the investigator seeks. Numerous other methods exist,
-transformation from exposure to the new vistas.                  but they are minority disciplines in Victorian Britain:
-Subsequent journeys do not have a Sanity cost, although
-what investigators see on, or from, the Astral Plane may          • The I Ching: a Chinese system well-known in the
-have its own Sanity cost as per normal. If an outside               Golden Dawn.
-party awakens the occultist’s body by shaking them, the           • Augury: interpreting the flight of birds; quite
-wrench causes the automatic loss of 1 Sanity point.                 common in Classical times, mostly now an extinct art.
-   Some real-world locations provide landmarks on the             • Haruspicy: reading the entrails and blood splashes
-Astral Plane, though in a form that look rather different           of sacrifices; common in Classical times, mostly now
-to their material ones. For example, Cleopatra’s Needle             an extinct art.
-in London looks like a jet-black spire crawling with              • Oneiromancy: interpretation of dreams.
-scorpions, shooting a crackling beacon of eldritch                • Drawing the Sortes: taking random texts from
-light into the astral sky, while the site of the Tyburn             books, particularly the Bible.
-Gallows (junction of Edgware and Bayswater Roads,                 • Geomancy: divination of random marks made upon
-London) is not visible in Victorian London since it was             the earth, from the Arabic ilm al-raml, or “science
-demolished, but it still appears as a towering tripod               of the sand.”
-edifice on the Astral Plane, surrounded by the ghosts
-of the hanged. The Keeper should determine what                    Note that casting Viking runestones is a late 20th-
-important landmarks on the Material Plane have a                 century innovation.
-corresponding presence in the Astral Plane, and devise
-suitable astral versions of them.                                  The investigator should explain what they are
-                                                                 trying to divine, and the Keeper then decides the
-DIVINATION (BASE: 00%)                                           difficulty of the roll required and imparts information
-[SPECIALIZATIONS]                                                accordingly. A failed roll leads to a vague, unhelpful
-                                                                 reading. A failed pushed roll always results in a
- • Cost: 1D6 magic points                                        misleadingly false reading, and there is a 5% chance
- • Time required: 1D10 minutes                                   that it draws the attention of an Astral Vermin (page
-                                                                 59). Note that Divination can be an excellent in-
-Divination is an attempt to “read” (by randomized                character alternative to making an Idea roll.
-means), the forces at play in a situation, whether
-occult, spiritual, emotional, or physical. Divinatory            Example: Xerxes Arundell seeks to divine the outcome
-methods are disciplines, not spells, and rely on the             of the 2:30 horse race at Kempton, but fails the roll
-interpretation of symbolism as well as flashes of                badly and, as funds are scarce, decides to push the roll—
-inspiration. Success bestows a profound insight into a           which he fails again. Today is not his lucky day and
+entity (see Astral Combat, page 56). Practitioners cannot push this skill roll, although they can try it again after 1D6+2 hours following a failed attempt. When used, the occultist experiences having a glowing, naked body made of energy or light, and may use that body on the Astral Plane as if it were “real”— casting spells, brawling, and interacting “physically” with other astral travelers, although they cannot carry equipment or weapons. And, as noted above, the occultist’s astral body cannot interact with the Material World in any way—it cannot open boxes or books, for example. Two people meeting on the Astral Plane can converse freely. Anyone under surveillance from the Astral Plane may notice if they succeed with an Astral Awareness roll. The occultist can wake at will; the trance lasts 1D3 hours and leaves them with 1 magic point remaining. There is a lingering sense of dislocation and exhaustion. The Sanity cost for the first successful use of this skill is 1D4, as the occultist undergoes a permanent transformation from exposure to the new vistas. Subsequent journeys do not have a Sanity cost, although what investigators see on, or from, the Astral Plane may have its own Sanity cost as per normal. If an outside party awakens the occultist’s body by shaking them, the wrench causes the automatic loss of 1 Sanity point. Some real-world locations provide landmarks on the Astral Plane, though in a form that look rather different to their material ones. For example, Cleopatra’s Needle in London looks like a jet-black spire crawling with scorpions, shooting a crackling beacon of eldritch light into the astral sky, while the site of the Tyburn Gallows (junction of Edgware and Bayswater Roads, London) is not visible in Victorian London since it was demolished, but it still appears as a towering tripod edifice on the Astral Plane, surrounded by the ghosts of the hanged. The Keeper should determine what important landmarks on the Material Plane have a corresponding presence in the Astral Plane, and devise suitable astral versions of them.
 
-                                                 CHAPTER 2
+DIVINATION (BASE: 00%) [SPECIALIZATIONS]
 
-not only does he lose the shirt off his back, but he also        • If the target of the attack wins the opposed POW roll,
-attracts the attention of an Astral Vermin that begins to          the attacker loses 1D10 MP. An astral entity usually
-drain his magic points as he sleeps. He is found several           flees before reaching zero MP; if it is reduced to
-days later, barely conscious, in his Mayfair flat by Jane          zero, it disappears—dead or simply vanquished,
-Griffin, a fellow member and Practicus Adeptus Minor.              determined by the Keeper.
-Jane makes her Occult roll and identifies the malady             • Combat spells, such as Dread Curse of Azathoth, can
-is supernatural in nature, and an Astral Awareness                 be used on the Astral Plan; if one would normally
-roll identifies the nature of the cause. She successfully          cause hit point damage, such as Wrath of Ages, it
-performs a Hermetic Ritual to enhance her Astral                   instead causes damage to the astral body (MP instead
-Exorcism spell, and Xerxes begins to recover.                      of HP).
-                                                                 • An investigator can break off combat at any time
-                                                                   after the initial attack and wake up in their own
-                                                                   body, provided they have at least 1 point of POW.
-ASTRAL COMBAT                                                    • The “silver cord” that links body and projected
-Most astral fauna is harmless or indifferent to the                “soul” is the embodiment of the occultist’s POW.
-traveler—but not all. Some entities are hungry and                 If their POW is lost or consumed (reduced to zero)
-seek sustenance in the form of magic points (MP),                  for any reason on the Astral Plane, they are never
-while others—perhaps entities humanity might                       able to find their way back to their body and wake
-describe as “demons” and “devils”—seek permanent                   up, provoking a Sanity roll (1D4/1D10 loss) upon
-bodily possession. Some are territorial or have malign             this realization; in addition, for each “day” they are
-motivations of their own. Rarer still are the soul-eaters          adrift in the Astral Plane, they suffer the loss of 1
-of the greater Cthulhu Mythos entities.                            point of Sanity. They may linger on the Astral Plane,
-                                                                   attempting to gain MP in some manner, hoping for
-Keeper note: it is normally not possible to initiate               rescue, and most likely going insane if their time on
-combat from the Material Plane to the Astral Plane,                the Astral Plane is lengthy, or else becoming fodder
-although some powerful Mythos entities, ancient                    for some astral predator.
-wizards, and so on may be exceptions to this rule.               • An investigator reduced to zero MP awakens
-                                                                   forcefully from their astral trance, blacks out
-                                                                   briefly, and suffers a Sanity roll (1/1D4 loss) from
-ASTRAL-ON-ASTRAL COMBAT                                            the shock. They wake up having regenerated 1 MP
-A being on the Astral Plane may initiate combat with               (if circumstances allow).
-another also on the Astral Plane. Two beings on the              • An investigator reduced to zero MP and zero POW
-Astral Plane can see each other clearly; a Sanity                  suffers the annihilation of their “life force,” although
-check may apply. Use the following to determine how                their physical body might carry on living for a few
-combat proceeds.                                                   days before wasting away.
-                                                                 • Human-on-human astral brawling is, therefore,
- • Attacks are always at point-blank range; no ranged              relatively harmless, and undoubtedly Yeats and
-   attacks occur on this plane.                                    Crowley went toe-to-toe on the Astral Plane;
- • Attacks are not actually physical, but, to the                  however, reduction to zero MP leaves the loser open
-   participant, appear as normal combat (using fists,              to Possession (page 57).
-   tentacles, and so on)—usually fists for investigators,
-   since it is rare for human antagonists to possess
-   weapons on the Astral Plane (see Sword of the                 ASTRAL-TO-MATERIAL COMBAT
-   Spirit, page 64).                                             More rarely, an astral entity may initiate combat on
- • An astral attack consists of an opposed POW roll.             someone in the Material World. Astral races/monsters
- • Initiative is determined by POW order, highest first.         don’t normally notice material ones, but exceptions
- • If the attacking being wins the opposed roll, their           do exist, and some physical places with a reputation
-   opponent suffers 1D10 MP loss. Powerful entities              for being haunted or cursed are just thin spots in the
-   (i.e., Mythos gods, “greater demons,” and superior            astral veil, where predators are able to reach through
-   astral travelers, such as ancient wizards) cause 2D10         to feast on the embodied. Certain acts can also draw
-   MP loss, or more—and some of these may also cause             astral attention—for example, when an occultist or
-   permanent POW loss.                                           medium has used their mystical skills to become
-                                                                 aware of an astral entity (or ghost), this awareness
+- Cost: 1D6 magic points • Time required: 1D10 minutes
 
-                                         OCCULT SECRETS
-                                       & THE GOLDEN DAWN
+Divination is an attempt to “read” (by randomized means), the forces at play in a situation, whether occult, spiritual, emotional, or physical. Divinatory methods are disciplines, not spells, and rely on the interpretation of symbolism as well as flashes of inspiration. Success bestows a profound insight into a
 
-becomes mutual. Use the following to determine this                   • At zero MP, the target faints and may be open to
-form of astral combat.                                                  Possession (following); otherwise, after a rest, they
-                                                                        regain their senses and can recover MP normally.
-• Decide: is the astral attacker visible to the target
-  and/or onlookers? Ghosts are often visible to normal
-  perception, but astral entities normally are not, and in           POSSESSION
-  that case, make an Astral Awareness (page 52) roll.                When an astral creature reduces a corporeal target’s MP
-• A target on the Material Plane, attacked by an astral              to zero, the entity may, if it wishes, automatically possess
-  entity, can fight back only if they know it is happening.          the target. In doing so, it shares the target’s body and, as
-  Such spiritual combat may look to others like the                  its MPs naturally regenerate over time and rest, keeps all
-  target of the attack is flailing wildly at the empty air           but 1D6+1 for itself. It does not take over an investigator’s
-  or just freezing on the spot with a look of shock. Either          actions or body, but exerts a subtle influence on their
-  way, combat continues, with opposed POW rolls, as per              personality, causing nightmares, mood swings, strange
-  Astral-to-Astral Combat (above) until one side or the              urges and hungers, inexplicable lapses of concentration
-  other runs out of MP or the astral attacker disengages.            or memory, restlessness, sleepwalking and sleep-talking,
-• If the target on the Material Plane knows they are being           and bizarre obsessions—the Keeper should tailor these
-  attacked, they suffer a Sanity roll (0/1D4 loss) when first        as required to the needs of the scenario.
+present situation, or into a probable future outcome of events. The future is not fixed, or at least not exactly. The Keeper decides the events but doesn’t control the dice—remember, divinatory warning of investigator death can just mean a close call. Skill specializations must develop separately for each of the main branches or paths of Divination, which are:
 
-                                                                                                                                     Astral Combat
-  attacked, and then lose 1 point of Sanity every time they
-  take MP loss thereafter during the combat.                          • Full “demonic-style” possession, as seen in movies, is
-• If the target on the Material Plane doesn’t know what                 possible, but reserve such extraordinary displays for
-  is happening (they cannot see the attacker, or fail an                NPCs, since this type of possession robs players of
-  Astral Awareness roll), they just feel awful and may                  autonomy and leaves them twiddling their thumbs.
-  lose MP steadily to zero, if the combat continues.                  • Living humans cannot possess other humans, as
+- Astrology: divination by the position of the planets compared with the subject’s time of birth. • Cartomancy: divination by a deck of cards, usually the tarot. • Dowsing: divination by rod or pendulum.
 
-                                                   CHAPTER 2
+Astrology provides the best means of divining future events. Cartomancy provides the best means of gaining insight into present situations. Dowsing, whether in the field or over a map, provides the best means of finding the physical location of something the investigator seeks. Numerous other methods exist, but they are minority disciplines in Victorian Britain:
 
-   they are tied to their own bodies. Ghosts and some               all the victim’s MPs are consumed, although this
-   other astral entities can, at the Keeper’s option, but           happens relatively rarely and may be a mistake on the
-   normally only for 1D10 hours—the Keeper may extend               astral predator’s part—it is possible that it simply gets
-   this time if they wish. Possessed investigators get the          “stuck” in its prey’s body, like a trash-diving fox with
-   opportunity to throw out the possessing entity with              its head wedged in the can it has been licking clean.
-   an opposed POW roll every 10 hours thereafter (this              Astral predators vary in size, and the profile below
-   roll may be made in secret by the Keeper).                       defines an average specimen.
- • Some ghosts (and possibly other monsters) may
-   possess the dead, who have zero MP, although limit               STR —    CON —       SIZ 65     DEX —          INT 30
-   this possession to a maximum of 1D10 minutes at the              APP —    POW 70 EDU —           SAN —          MP 14
-   Keeper’s discretion.                                             DB: —    Build: 3 Move: 10*
-                                                                    *Swimming through the Astral Plane.
-   Possessing entities/spirits are discernable with the
-Astral Awareness skill (page 52), but cannot be engaged             Combat
-in combat on the Astral Plane, as their victim’s own bodily         Attacks per round: 1 (jaws)
-aura is a very effective shield. The only real way to evict         An astral creature, it attacks with POW through an
-them is an exorcism, which may take the form of the spell           opposed roll (see Astral Combat, page 56).
-Astral Exorcism (page 61), a spell such as Cast Out the
-Devil* or Dismiss Spirit*, or a religious/folk magical rite.        Fighting (POW)         70% (35/14), damage 1D10 MP
-                                                                    Dodge		                n/a (astral combat consists of
-  *See The Grand Grimoire of Cthulhu Mythos Magic.                  		                     opposed POW rolls only)
+- The I Ching: a Chinese system well-known in the Golden Dawn. • Augury: interpreting the flight of birds; quite common in Classical times, mostly now an extinct art. • Haruspicy: reading the entrails and blood splashes of sacrifices; common in Classical times, mostly now an extinct art. • Oneiromancy: interpretation of dreams. • Drawing the Sortes: taking random texts from books, particularly the Bible. • Geomancy: divination of random marks made upon the earth, from the Arabic ilm al-raml, or “science of the sand.”
 
-                                                                    Armor: 1-point rubbery “hide;” reduces MP loss.
-                                                                    Spells: none.
-ASTRAL MONSTERS                                                     Sanity loss: 1/1D6 to encounter (visualize) an astral
-Many different types of entities inhabit or move through            predator.
-the Astral Plane, including Mythos creatures with a
+Note that casting Viking runestones is a late 20th- century innovation.
 
-                                                                                                                                Astral Predator
-multi-dimensional aspect; some possibilities include:
+The investigator should explain what they are trying to divine, and the Keeper then decides the difficulty of the roll required and imparts information accordingly. A failed roll leads to a vague, unhelpful reading. A failed pushed roll always results in a misleadingly false reading, and there is a 5% chance that it draws the attention of an Astral Vermin (page 59). Note that Divination can be an excellent in- character alternative to making an Idea roll.
 
- • Desh**
- • Dimensional Shamblers*
- • Ghosts*
- • Hunting Horrors*
- • People of K’n-yan**
- • Rat-things*
- • Spectral Hunters**
- • Terrors from Beyond**
- • Worm that Walks**
+Example: Xerxes Arundell seeks to divine the outcome of the 2:30 horse race at Kempton, but fails the roll badly and, as funds are scarce, decides to push the roll— which he fails again. Today is not his lucky day and
 
-  *See Call of Cthulhu: Keeper Rulebook.
-  **See Malleus Monstrorum (Vol. 1).
+not only does he lose the shirt off his back, but he also attracts the attention of an Astral Vermin that begins to drain his magic points as he sleeps. He is found several days later, barely conscious, in his Mayfair flat by Jane Griffin, a fellow member and Practicus Adeptus Minor. Jane makes her Occult roll and identifies the malady is supernatural in nature, and an Astral Awareness roll identifies the nature of the cause. She successfully performs a Hermetic Ritual to enhance her Astral Exorcism spell, and Xerxes begins to recover.
 
-  The two creatures following are the most common
-fauna native to the plane, and are suitable antagonists
-for investigators’ first astral explorations.
+## Astral Combat
 
-ASTRAL PREDATOR, SHARKS FROM BEYOND
-On their own plane, astral predators appear as
-enormous, bloated maggots, propelled by whipping
-cilia. Their puckered mouthparts unfurl to reveal rows
-of spiraling teeth as they lunge at their prey. They are
-completely invisible on the Material Plane.
-   They seek to feed upon magic points, and, if the
-victim has a material body, they may possess it once
+Most astral fauna is harmless or indifferent to the traveler—but not all. Some entities are hungry and seek sustenance in the form of magic points (MP), while others—perhaps entities humanity might describe as “demons” and “devils”—seek permanent bodily possession. Some are territorial or have malign motivations of their own. Rarer still are the soul-eaters of the greater Cthulhu Mythos entities.
 
-                                      OCCULT SECRETS
-                                    & THE GOLDEN DAWN
+Keeper note: it is normally not possible to initiate combat from the Material Plane to the Astral Plane, although some powerful Mythos entities, ancient wizards, and so on may be exceptions to this rule.
 
-ASTRAL VERMIN, PARASITIC FEEDERS
-Some astral beings have a parasitical nature, attaching
-themselves unnoticed to the psyche of their victims
-and then siphoning their essence each night as they
-sleep. Like leeches, they are stealth feeders, relying
-on their Material Plane victims being unaware of their
-approach, and so have poor combat capabilities.
-   On the Astral Plane, astral vermin appear as big,
-wrinkled, floating balloons of skin with a cluster of
-razor-spined claws dangling below, which they use to
-dig into their victim’s mind. Astral vermin are immune
+## Astral-On-Astral Combat
 
-                                                                                                                           Astral Vermin
-to attacks from the Material Plane; only exorcisms and
-wards have any effect.
-   If combating astral vermin on the Astral Plane, they
-tend to have few MPs and burst easily when reduced to
-zero, but the psychic backlash of their death provokes
-a Sanity roll (1/1D6 loss) to any victim to whom they
-were currently attached.
+A being on the Astral Plane may initiate combat with another also on the Astral Plane. Two beings on the Astral Plane can see each other clearly; a Sanity check may apply. Use the following to determine how combat proceeds.
 
-STR —      CON —       SIZ 50    DEX —        INT 20
-APP —      POW 40       EDU —    SAN —        MP 8*
-DB: —      Build: 1    Move: 4**
-                                                                HERMETIC SPELLS
-*May be higher if currently feeding (add +1D6 to +2D6).         Hermetic spells, like Folk Magic, tend to be low-powered
-**Swimming through the Astral Plane.                            in comparison to Mythos spells, and are also zero to
-                                                                low-cost in terms of Sanity as they are meant to be cast
-Combat                                                          regularly as part of magical practice. Hermetic spells
-Attacks per round: 1 (claws)                                    are entirely concerned with the challenges of Astral
-                                                                Travel. These spells, as previously noted, are taught to
-An astral creature, it attacks with POW through an              members of the Hermetic Order of the Golden Dawn,
-opposed roll (see Astral Combat, page 56). It uses              although students of other occult traditions may know
-its attack to fasten onto its target and begins to feed,        these spells at the Keeper’s discretion.
-eating 1D6 MP immediately, and then 1D6 MP each
-time the victim goes to sleep. One successful attack is
-all that it needs to latch on. When the victim’s MP are         OUTER ORDER SPELLS
-exhausted, the astral vermin then consumes 1D6 POW
-per sleep, and when POW is exhausted, it consumes               PENTAGRAM OF PROTECTION
-1D6 CON per sleep. At zero CON, the victim dies.                 • Cost: 1 MP
-                                                                 • Casting time: 1 round
-Fighting (POW) 40% (20/8), damage 1D6 MPs,
-		             then 1D6 MP per sleep of the                     A protective pentacle symbol (a pentagram
-		victim (see above)                                            surrounded by a circle), sketched in the air using a
-Dodge		        n/a (astral combat consists of                   ritual knife made from steel. Cast on the Material
-		             opposed POW rolls only)                          Plane, this spell provides 2D10 hours of protection
-                                                                from the attention of Astral Vermin (above), and
-Armor: none.                                                    actively repels these creatures—though it will not
-Spells: none.                                                   dislodge one that is already feeding. This spell must
-Sanity loss: 1/1D4 to encounter (visualize) astral              be cast on the Material Plane—it cannot be cast on the
-vermin.                                                         Astral Plane because it’s not possible to take a steel
-                                                                knife there.
+- Attacks are always at point-blank range; no ranged attacks occur on this plane. • Attacks are not actually physical, but, to the participant, appear as normal combat (using fists, tentacles, and so on)—usually fists for investigators, since it is rare for human antagonists to possess weapons on the Astral Plane (see Sword of the Spirit, page 64). • An astral attack consists of an opposed POW roll. • Initiative is determined by POW order, highest first. • If the attacking being wins the opposed roll, their opponent suffers 1D10 MP loss. Powerful entities (i.e., Mythos gods, “greater demons,” and superior astral travelers, such as ancient wizards) cause 2D10 MP loss, or more—and some of these may also cause permanent POW loss.
 
-                                                                Note: The Golden Dawn encourages its occultists to
-                                                                cast this spell reflexively, multiple times a day—on
-                                                                waking, before sleep, and before every ritual or spell
+- If the target of the attack wins the opposed POW roll, the attacker loses 1D10 MP. An astral entity usually flees before reaching zero MP; if it is reduced to zero, it disappears—dead or simply vanquished, determined by the Keeper. • Combat spells, such as Dread Curse of Azathoth, can be used on the Astral Plan; if one would normally cause hit point damage, such as Wrath of Ages, it instead causes damage to the astral body (MP instead of HP). • An investigator can break off combat at any time after the initial attack and wake up in their own body, provided they have at least 1 point of POW. • The “silver cord” that links body and projected “soul” is the embodiment of the occultist’s POW. If their POW is lost or consumed (reduced to zero) for any reason on the Astral Plane, they are never able to find their way back to their body and wake up, provoking a Sanity roll (1D4/1D10 loss) upon this realization; in addition, for each “day” they are adrift in the Astral Plane, they suffer the loss of 1 point of Sanity. They may linger on the Astral Plane, attempting to gain MP in some manner, hoping for rescue, and most likely going insane if their time on the Astral Plane is lengthy, or else becoming fodder for some astral predator. • An investigator reduced to zero MP awakens forcefully from their astral trance, blacks out briefly, and suffers a Sanity roll (1/1D4 loss) from the shock. They wake up having regenerated 1 MP (if circumstances allow). • An investigator reduced to zero MP and zero POW suffers the annihilation of their “life force,” although their physical body might carry on living for a few days before wasting away. • Human-on-human astral brawling is, therefore, relatively harmless, and undoubtedly Yeats and Crowley went toe-to-toe on the Astral Plane; however, reduction to zero MP leaves the loser open to Possession (page 57).
 
-                                                                         CHAPTER 2
+## Astral-To-Material Combat
 
-                          casting—to ensure they are always warded from the              thoughts to focus on and relive anguish previously
-                          predations of the astral vermin.                               suffered. Such unfortunates lose 1D6 Sanity points
-                                                                                         rather than gain them. The isolation and meditation
-                          RESTORATIVE MEDITATION                                         can be extended in the hope that another month’s
-                                                                                         work will result in a better outcome. Two continuous
-                            Cost: none                                                   months is the maximum duration one may devote to
-                            Casting time: 1 month                                        this “spell.” After that, no further Sanity gain or loss
-                                                                                         is possible.
-                          A technique that provides mental restoration
+More rarely, an astral entity may initiate combat on someone in the Material World. Astral races/monsters don’t normally notice material ones, but exceptions do exist, and some physical places with a reputation for being haunted or cursed are just thin spots in the astral veil, where predators are able to reach through to feast on the embodied. Certain acts can also draw astral attention—for example, when an occultist or medium has used their mystical skills to become aware of an astral entity (or ghost), this awareness
+
+## Occult Secrets
+& THE GOLDEN DAWN
+
+becomes mutual. Use the following to determine this form of astral combat.
+
+- Decide: is the astral attacker visible to the target and/or onlookers? Ghosts are often visible to normal perception, but astral entities normally are not, and in that case, make an Astral Awareness (page 52) roll. • A target on the Material Plane, attacked by an astral entity, can fight back only if they know it is happening. Such spiritual combat may look to others like the target of the attack is flailing wildly at the empty air or just freezing on the spot with a look of shock. Either way, combat continues, with opposed POW rolls, as per Astral-to-Astral Combat (above) until one side or the other runs out of MP or the astral attacker disengages. • If the target on the Material Plane knows they are being attacked, they suffer a Sanity roll (0/1D4 loss) when first attacked, and then lose 1 point of Sanity every time they take MP loss thereafter during the combat. • If the target on the Material Plane doesn’t know what is happening (they cannot see the attacker, or fail an Astral Awareness roll), they just feel awful and may lose MP steadily to zero, if the combat continues.
+
+- At zero MP, the target faints and may be open to Possession (following); otherwise, after a rest, they regain their senses and can recover MP normally.
+
+## Possession
+
+When an astral creature reduces a corporeal target’s MP to zero, the entity may, if it wishes, automatically possess the target. In doing so, it shares the target’s body and, as its MPs naturally regenerate over time and rest, keeps all but 1D6+1 for itself. It does not take over an investigator’s actions or body, but exerts a subtle influence on their personality, causing nightmares, mood swings, strange urges and hungers, inexplicable lapses of concentration or memory, restlessness, sleepwalking and sleep-talking, and bizarre obsessions—the Keeper should tailor these as required to the needs of the scenario.
+
+Astral Combat
+
+- Full “demonic-style” possession, as seen in movies, is possible, but reserve such extraordinary displays for NPCs, since this type of possession robs players of autonomy and leaves them twiddling their thumbs. • Living humans cannot possess other humans, as
+
+they are tied to their own bodies. Ghosts and some other astral entities can, at the Keeper’s option, but normally only for 1D10 hours—the Keeper may extend this time if they wish. Possessed investigators get the opportunity to throw out the possessing entity with an opposed POW roll every 10 hours thereafter (this roll may be made in secret by the Keeper). • Some ghosts (and possibly other monsters) may possess the dead, who have zero MP, although limit this possession to a maximum of 1D10 minutes at the Keeper’s discretion.
+
+Possessing entities/spirits are discernable with the Astral Awareness skill (page 52), but cannot be engaged in combat on the Astral Plane, as their victim’s own bodily aura is a very effective shield. The only real way to evict them is an exorcism, which may take the form of the spell Astral Exorcism (page 61), a spell such as Cast Out the Devil* or Dismiss Spirit*, or a religious/folk magical rite.
+
+- See The Grand Grimoire of Cthulhu Mythos Magic.
+
+## Astral Monsters
+
+Many different types of entities inhabit or move through the Astral Plane, including Mythos creatures with a multi-dimensional aspect; some possibilities include:
+
+- Desh** • Dimensional Shamblers* • Ghosts* • Hunting Horrors* • People of K’n-yan** • Rat-things* • Spectral Hunters** • Terrors from Beyond** • Worm that Walks**
+
+- See Call of Cthulhu: Keeper Rulebook. **See Malleus Monstrorum (Vol. 1).
+
+The two creatures following are the most common fauna native to the plane, and are suitable antagonists for investigators’ first astral explorations.
+
+## Astral Predator, Sharks From Beyond
+On their own plane, astral predators appear as enormous, bloated maggots, propelled by whipping cilia. Their puckered mouthparts unfurl to reveal rows of spiraling teeth as they lunge at their prey. They are completely invisible on the Material Plane. They seek to feed upon magic points, and, if the victim has a material body, they may possess it once
+
+all the victim’s MPs are consumed, although this happens relatively rarely and may be a mistake on the astral predator’s part—it is possible that it simply gets “stuck” in its prey’s body, like a trash-diving fox with its head wedged in the can it has been licking clean. Astral predators vary in size, and the profile below defines an average specimen.
+
+STR — CON — SIZ 65 DEX — INT 30 APP — POW 70 EDU — SAN — MP 14 DB: — Build: 3 Move: 10* *Swimming through the Astral Plane.
+
+Combat Attacks per round: 1 (jaws) An astral creature, it attacks with POW through an opposed roll (see Astral Combat, page 56).
+
+Fighting (POW) 70% (35/14), damage 1D10 MP Dodge n/a (astral combat consists of opposed POW rolls only)
+
+Armor: 1-point rubbery “hide;” reduces MP loss. Spells: none. Sanity loss: 1/1D6 to encounter (visualize) an astral predator.
+
+Astral Predator
+
+## Occult Secrets
+& THE GOLDEN DAWN
+
+## Astral Vermin, Parasitic Feeders
+Some astral beings have a parasitical nature, attaching themselves unnoticed to the psyche of their victims and then siphoning their essence each night as they sleep. Like leeches, they are stealth feeders, relying on their Material Plane victims being unaware of their approach, and so have poor combat capabilities. On the Astral Plane, astral vermin appear as big, wrinkled, floating balloons of skin with a cluster of razor-spined claws dangling below, which they use to dig into their victim’s mind. Astral vermin are immune to attacks from the Material Plane; only exorcisms and wards have any effect. If combating astral vermin on the Astral Plane, they tend to have few MPs and burst easily when reduced to zero, but the psychic backlash of their death provokes a Sanity roll (1/1D6 loss) to any victim to whom they were currently attached.
+
+STR — CON — SIZ 50 DEX — INT 20 APP — POW 40 EDU — SAN — MP 8* DB: — Build: 1 Move: 4**
+
+- May be higher if currently feeding (add +1D6 to +2D6). **Swimming through the Astral Plane.
+
+Combat Attacks per round: 1 (claws)
+
+An astral creature, it attacks with POW through an opposed roll (see Astral Combat, page 56). It uses its attack to fasten onto its target and begins to feed, eating 1D6 MP immediately, and then 1D6 MP each time the victim goes to sleep. One successful attack is all that it needs to latch on. When the victim’s MP are exhausted, the astral vermin then consumes 1D6 POW per sleep, and when POW is exhausted, it consumes 1D6 CON per sleep. At zero CON, the victim dies.
+
+Fighting (POW) 40% (20/8), damage 1D6 MPs, then 1D6 MP per sleep of the victim (see above) Dodge n/a (astral combat consists of opposed POW rolls only)
+
+Armor: none. Spells: none. Sanity loss: 1/1D4 to encounter (visualize) astral vermin.
+
+Astral Vermin
+
+## Hermetic Spells
+
+Hermetic spells, like Folk Magic, tend to be low-powered in comparison to Mythos spells, and are also zero to low-cost in terms of Sanity as they are meant to be cast regularly as part of magical practice. Hermetic spells are entirely concerned with the challenges of Astral Travel. These spells, as previously noted, are taught to members of the Hermetic Order of the Golden Dawn, although students of other occult traditions may know these spells at the Keeper’s discretion.
+
+## Outer Order Spells
+
+## Pentagram Of Protection
+
+- Cost: 1 MP • Casting time: 1 round
+
+Aprotective pentacle symbol (a pentagram surrounded by a circle), sketched in the air using a ritual knife made from steel. Cast on the Material Plane, this spell provides 2D10 hours of protection from the attention of Astral Vermin (above), and actively repels these creatures—though it will not dislodge one that is already feeding. This spell must be cast on the Material Plane—it cannot be cast on the Astral Plane because it’s not possible to take a steel knife there.
+
+Note: The Golden Dawn encourages its occultists to cast this spell reflexively, multiple times a day—on waking, before sleep, and before every ritual or spell
+
+casting—to ensure they are always warded from the predations of the astral vermin.
+
+## Restorative Meditation
+
+Cost: none Casting time: 1 month
+
+A technique that provides mental restoration through long-form meditation. The caster isolates from all worldly influences for a period of at least one month, during which time they must focus only upon meditation and ritual purification. At the end of this time of deep contemplation, they can attempt a Sanity roll: if successful, they have 1D6 Sanity points restored. Points recovered with this technique can never exceed the maximum amount permitted (99 minus their Cthulhu Mythos skill). A fumbled Sanity roll means that something corrupted the meditation, twisting the person’s
+
 Pentagram of Protection
 
-                          through long-form meditation. The caster isolates
-                          from all worldly influences for a period of at least           INNER ORDER SPELLS
-                          one month, during which time they must focus only
-                          upon meditation and ritual purification. At the end of         AMULET OF ASTRAL PROTECTION
-                          this time of deep contemplation, they can attempt a
-                          Sanity roll: if successful, they have 1D6 Sanity points         • Cost: 10 magic points per day; 1 POW; 1 Sanity point
-                          restored. Points recovered with this technique can              • Casting time: 1 week
-                          never exceed the maximum amount permitted (99
-                          minus their Cthulhu Mythos skill).                             This spell may only be cast in conjunction with a
-                            A fumbled Sanity roll means that something                   successful Hermetic Ritual (page 51) skill roll. The
-                          corrupted the meditation, twisting the person’s                casting process involves personal cleansing for one
+thoughts to focus on and relive anguish previously suffered. Such unfortunates lose 1D6 Sanity points rather than gain them. The isolation and meditation can be extended in the hope that another month’s work will result in a better outcome. Two continuous months is the maximum duration one may devote to this “spell.” After that, no further Sanity gain or loss is possible.
 
-                                      OCCULT SECRETS
-                                    & THE GOLDEN DAWN
+## Inner Order Spells
 
-week, and then crafting, consecrating, and attuning an          Golden Dawn tutors often recommend this spell as
-amulet—a gem of schorl (black tourmaline) inscribed             a follow-up to any sort of exorcism. It is an integral
-with the Sixth Pentacle of Mars. The process demands            part of the Abramelin Ritual (page 63) too, which
-that the caster also immerses themselves at sunrise             involves binding multiple devils over many days. Bind
-and sunset in cold fresh water; abstains from work,             Astral Entity is cast from the Material Plane on an
-sex, alcohol, drugs, and any sustenance except bread            entity visible on, and native to, the Astral Plane; in
-and water; and that they spend most of their free               theory, it could be cast on the Astral Plane, though that
-waking hours in a calm, meditative (or prayerful)               is not what the Golden Dawn teaches as best practice.
-state. No other spells may be cast while this week-long         It cannot be cast on a human astral traveler because
-process takes place. A successful POW roll indicates            they have a physical anchor outside the Astral Plane,
-that the occultist’s willpower holds out that long.             nor can it be cast on a being with existence or origin
-   Once created, the amulet protects the wearer’s               in another dimension or dimensions.
-body from astral intrusion, such as stopping a Terror              The caster must succeed with an opposed POW roll
-from Beyond taking a bite out of the holder’s physical          against a single astral target, and the spell may be
-body, or acting to prevent possession by a ghost, astral        bolstered by the Hermetic Ritual skill (page 51). If
-predator, or other native of the Astral Plane—which             the caster commits MP equal to at least one-fifth of
-monsters this category encompasses is determined by             the target’s POW, they gain a bonus die—the amount
-the Keeper. The amulet does not provide protection              required to equal one-fifth is not known in advance,
-in astral combat or prevent astral attack, it simply            although a successful Divination skill (page 55)
-ensures that the holder’s body remains inviolate.               or Hard Astral Awareness skill (page 52) roll may
-Lastly, the amulet also repels any astral vermin                provide some guidance as to the level of MPs required.
-attempting to attach to the wearer; the vermin falls            Binding spells may not be cast while actively engaged
-away and withers like a leaky balloon and then dies.            in physical or astral combat.
-   The amulet can be a gift to another person,                     If the caster wins the POW battle, they bind the
-but unless it is given freely and willingly, it has no          entity and then have two options:
-protective power for them.
-                                                                 • They may give the bound entity a single command
-ASTRAL EXORCISM                                                    with a limited duration (at a minimum, the binding
-                                                                   lasts long enough for the entity to carry out this
- • Cost: 4 magic points; 1 Sanity point                            command). For example, “Attack William Butler
- • Casting time: 5 minutes                                         Yeats” requires the caster to have a firm mental
-                                                                   image of what Yeats looks like on the Astral Plane,
-This spell evicts possessing spirits and astral vermin             as the monster seeks out that “psychic description,”
-from a living being. It can be cast from either the                not the name.
-Material or the Astral Plane, and forces the entity              • They may bind the entity to “keep the peace,”
-out of its victim and back onto the Astral Plane. The              which is to say, to depart the Material Plane or
-caster forces an opposed POW roll with the possessing              otherwise remain on the Astral Plane and not
-entity—the caster can choose to bolster their chances              trouble the Material world. This form of the binding
-with the opposed roll through use of the Hermetic                  is permanent for the lifetime of the caster; however,
-Ritual skill (page 51). If the caster wins the opposed             the entity may attempt an opposed POW roll to break
-POW roll, the possessing entity is cast out and stunned            free of this binding every time the caster falls to zero
-for 1D6 rounds thereafter—just enough time for the                 physical hit points/unconsciousness (but not sleep).
-caster and formerly possessed victim to get away.
-   If cast from the Material Plane, a successful Astral         Example: Lady Constantine (a Golden Dawn occultist,
-Awareness skill (page 52) roll is necessary to correctly        POW 50, MP currently 10), and Jenny Stewart (a
-target the spell—meaning that the entity can see the            medium) are on a haunted steamship, trying to lay a
-caster and is, if exorcised, now free to launch a new           particularly hostile ghost to rest. Lady Constantine has
-attack against the caster—albeit at least 1D6 rounds            attempted a Hermetic Ritual to increase her chances at
-later when it recovers from the stun.                           Binding, but failed her skill roll. She could either begin
-                                                                the ritual again and push her roll, or go ahead with the
-BIND ASTRAL ENTITY                                              Binding, at greater risk. The two decide to carry on.
-                                                                  Jenny Stewart opens a séance to lure the ghost in.
- • Cost: 1 Sanity point                                         The ghost is visible, though transparent, when it
- • Casting time: 1 round                                        manifests, so an Astral Awareness roll is not necessary.
+## Amulet Of Astral Protection
 
-                                                                      CHAPTER 2
+- Cost: 10 magic points per day; 1 POW; 1 Sanity point • Casting time: 1 week
 
-                     It looks like the corpse of a drowned sailor, bloated and        This spell is cast before the occultist enters the
+This spell may only be cast in conjunction with a successful Hermetic Ritual (page 51) skill roll. The casting process involves personal cleansing for one
+
+## Occult Secrets
+& THE GOLDEN DAWN
+
+week, and then crafting, consecrating, and attuning an amulet—a gem of schorl (black tourmaline) inscribed with the Sixth Pentacle of Mars. The process demands that the caster also immerses themselves at sunrise and sunset in cold fresh water; abstains from work, sex, alcohol, drugs, and any sustenance except bread and water; and that they spend most of their free waking hours in a calm, meditative (or prayerful) state. No other spells may be cast while this week-long process takes place. A successful POW roll indicates that the occultist’s willpower holds out that long. Once created, the amulet protects the wearer’s body from astral intrusion, such as stopping a Terror from Beyond taking a bite out of the holder’s physical body, or acting to prevent possession by a ghost, astral predator, or other native of the Astral Plane—which monsters this category encompasses is determined by the Keeper. The amulet does not provide protection in astral combat or prevent astral attack, it simply ensures that the holder’s body remains inviolate. Lastly, the amulet also repels any astral vermin attempting to attach to the wearer; the vermin falls away and withers like a leaky balloon and then dies. The amulet can be a gift to another person, but unless it is given freely and willingly, it has no protective power for them.
+
+## Astral Exorcism
+
+- Cost: 4 magic points; 1 Sanity point • Casting time: 5 minutes
+
+This spell evicts possessing spirits and astral vermin from a living being. It can be cast from either the Material or the Astral Plane, and forces the entity out of its victim and back onto the Astral Plane. The caster forces an opposed POW roll with the possessing entity—the caster can choose to bolster their chances with the opposed roll through use of the Hermetic Ritual skill (page 51). If the caster wins the opposed POW roll, the possessing entity is cast out and stunned for 1D6 rounds thereafter—just enough time for the caster and formerly possessed victim to get away. If cast from the Material Plane, a successful Astral Awareness skill (page 52) roll is necessary to correctly target the spell—meaning that the entity can see the caster and is, if exorcised, now free to launch a new attack against the caster—albeit at least 1D6 rounds later when it recovers from the stun.
+
+## Bind Astral Entity
+
+- Cost: 1 Sanity point • Casting time: 1 round
+
+Golden Dawn tutors often recommend this spell as a follow-up to any sort of exorcism. It is an integral part of the Abramelin Ritual (page 63) too, which involves binding multiple devils over many days. Bind Astral Entity is cast from the Material Plane on an entity visible on, and native to, the Astral Plane; in theory, it could be cast on the Astral Plane, though that is not what the Golden Dawn teaches as best practice. It cannot be cast on a human astral traveler because they have a physical anchor outside the Astral Plane, nor can it be cast on a being with existence or origin in another dimension or dimensions. The caster must succeed with an opposed POW roll against a single astral target, and the spell may be bolstered by the Hermetic Ritual skill (page 51). If the caster commits MP equal to at least one-fifth of the target’s POW, they gain a bonus die—the amount required to equal one-fifth is not known in advance, although a successful Divination skill (page 55) or Hard Astral Awareness skill (page 52) roll may provide some guidance as to the level of MPs required. Binding spells may not be cast while actively engaged in physical or astral combat. If the caster wins the POW battle, they bind the entity and then have two options:
+
+- They may give the bound entity a single command with a limited duration (at a minimum, the binding lasts long enough for the entity to carry out this command). For example, “Attack William Butler Yeats” requires the caster to have a firm mental image of what Yeats looks like on the Astral Plane, as the monster seeks out that “psychic description,” not the name. • They may bind the entity to “keep the peace,” which is to say, to depart the Material Plane or otherwise remain on the Astral Plane and not trouble the Material world. This form of the binding is permanent for the lifetime of the caster; however, the entity may attempt an opposed POW roll to break free of this binding every time the caster falls to zero physical hit points/unconsciousness (but not sleep).
+
+Example: Lady Constantine (a Golden Dawn occultist, POW 50, MP currently 10), and Jenny Stewart (a medium) are on a haunted steamship, trying to lay a particularly hostile ghost to rest. Lady Constantine has attempted a Hermetic Ritual to increase her chances at Binding, but failed her skill roll. She could either begin the ritual again and push her roll, or go ahead with the Binding, at greater risk. The two decide to carry on. Jenny Stewart opens a séance to lure the ghost in. The ghost is visible, though transparent, when it manifests, so an Astral Awareness roll is not necessary.
+
+It looks like the corpse of a drowned sailor, bloated and phosphorescent from the sea, that crawls up onto the deck, and lurches forward to attack Jenny the medium. Lady Constantine, standing well behind Jenny, now casts Bind Astral Entity; she loses 1 Sanity point for the spell. In the opposed POW struggle, she rolls 65% (a failure) and the ghost (POW 70) rolls a Regular success at 53%—it isn’t bound, and turns toward her, shrieking. The Keeper rules that Lady Constantine has one round—before the ghost seizes her—to re-cast the spell, losing another Sanity point. This time, she rolls 22%, a Hard success, while the ghost achieves only a Regular success with 45%. Winning this second attempt, Lady Constantine commands the ghost to pass on to the Afterlife (depart the Material Plane), and, with a wail, it vanishes.
+
 Bind Astral Entity
 
-                     phosphorescent from the sea, that crawls up onto the             Astral Plane. It creates a form of “spiritual” armor for
-                     deck, and lurches forward to attack Jenny the medium.            the duration of one astral journey. While the armor
-                     Lady Constantine, standing well behind Jenny, now                is invisible and incorporeal on the Material Plane,
-                     casts Bind Astral Entity; she loses 1 Sanity point for           it appears as a glowing suit of plate armor on the
-                     the spell. In the opposed POW struggle, she rolls 65%            Astral Plane, granting 1D8+2 points of protection
-                     (a failure) and the ghost (POW 70) rolls a Regular               per successful attack in astral combat (acting like
-                     success at 53%—it isn’t bound, and turns toward her,             mundane armor, it reduces the loss of magic rather
-                     shrieking. The Keeper rules that Lady Constantine has            than hit points). Thus, roll 1D8+2 each time the
-                     one round—before the ghost seizes her—to re-cast the             wearer is successfully hit to determine the level of
-                     spell, losing another Sanity point. This time, she rolls         protection afforded.
-                     22%, a Hard success, while the ghost achieves only a
-                     Regular success with 45%. Winning this second attempt,           HEXAGRAM RITUAL
-                     Lady Constantine commands the ghost to pass on to the
-                     Afterlife (depart the Material Plane), and, with a wail,          • Cost: 3 MP
-                     it vanishes.                                                      • Casting time: 1 round
+## Breastplate Of Righteousness
 
-                     BREASTPLATE OF RIGHTEOUSNESS                                     Taught to Adepts of the Second (or Inner) Order,
-                                                                                      this spell provides greater protection from astral
-                      • Cost: 4 MP                                                    entities. Cast before travel to the Astral Plane, and
-                      • Casting time: 5 minutes                                       before entering the necessary trance (see Astral
-                                                                                      Projection, page 54), a hexagram (six-pointed star)
-                                                                                      is sketched in the air using a steel ritual knife while
+- Cost: 4 MP • Casting time: 5 minutes
 
-                                  OCCULT SECRETS
-                                & THE GOLDEN DAWN
+This spell is cast before the occultist enters the Astral Plane. It creates a form of “spiritual” armor for the duration of one astral journey. While the armor is invisible and incorporeal on the Material Plane, it appears as a glowing suit of plate armor on the Astral Plane, granting 1D8+2 points of protection per successful attack in astral combat (acting like mundane armor, it reduces the loss of magic rather than hit points). Thus, roll 1D8+2 each time the wearer is successfully hit to determine the level of protection afforded.
 
-                                     THE ABRAMELIN RITUAL
- • Cost: 5 Magic Points per day; 2D10 Sanity               House’s subsequent unsavory reputation is
- • Casting time: 18 months                                 sometimes attributed to this interrupted rite. The
-                                                           caster must now concoct the Oil of Abramelin, a
-Various factions of the Golden Dawn claimed to             mixture of cinnamon, myrrh, galangal, and olive
-possess and utilize magical powers derived from            oil (following a recipe for anointing oil given in
-magical texts, such as The Key of Solomon, with            Exodus), and must copy onto parchment a series
-members of different factions accusing others              of sacred talismans (magical-word squares).
-of launching magical attacks and curses against               According to the instructions, the summoner
-them. Samuel Liddle MacGregor Mathers believed             then evokes and is challenged by four princes of
-that Abramelin demons were responsible for                 evil, eight sub-princes, and 316 of their servants;
-troubles that plagued him during the translation           these entities must be bound in the name of God—
-of the text of The Sacred Magic of Abramelin the           this is not likely to be something to play through
-Mage (1897, translated from the 18th- century              in-game, and, instead, can be summed up by three
-French edition), including the loss of half of the         opposed POW rolls:
-manuscript. One should note that Mather’s (and
-the French) text is incomplete, with only the older         • A Regular POW roll: commensurate with the
-German and Hebrew copies considered complete—                 binding of 316 servant “devils.”
-whether the English or French versions work as              • A Hard POW roll: to bind the eight sub-princes.
-desired is left to the Keeper to decide.                    • An Extreme POW roll: to bind the four “princes
-  After 1898, Aleister Crowley spends a significant           of evil.”
-amount of time performing various rites in his flat
-(apartment) at 69 Chancery Lane, where he has                 The result of this ritual is up to the Keeper, but
-two ritual rooms, one devoted to white magic and           it seems reasonable that Nyarlathotep—who is not
-one devoted to black. After October 1899, he tries         holy, nor protective, nor angelic—could turn up
-the full Abramelin Ritual at Boleskine House, on           in one of his more palatable disguises, to make
-the banks of Loch Ness, Scotland.                          use of the caster—who has demonstrated such
-  The Abramelin Ritual (or Operation) concerns             determination and focus—in his ineffable schemes.
-a magical working to summon the caster’s “Holy             Otherwise, the appearance of the caster’s “Holy
-Guardian Angel,” and thereby petition for the              Guardian Angel” should be a profound experience,
-granting of some form of gift. An investigator             with a Sanity roll (suggested 1D6/1D10 loss), and
-interested in this exhaustive magical rite should          grant one single “wish” that must be personal to
-be aware it is a major undertaking, requiring              the caster, i.e., it cannot grant world peace or the
-them to devote a year to prayer, fasting, and              destruction of the gods of the Mythos, but might
-chastity (granting them a bonus die to the final           grant a characteristic bump, fortune, or insight
-roll to determine success or failure), and then six        (certain useful knowledge or an increase in the
-lunar months of complete solitude to perform the           Occult or Cthulhu Mythos skill). Such a boon
-working, beginning on the first day after either           should be in line with the scope and nature of the
-Passover or Easter, depending on their religious           campaign and plot.
-background, and ending on the autumnal equinox.
-At this point, they should make a POW roll for the         Note: the scenario, “Saturnine Chalice,” found
-spell to succeed.                                          in Chaosium’s Dead Light and Other Dark Turns,
-  The caster is cautioned that once they start             specifically deals with an attempt at the Abramelin
-the ritual proper, they must complete it—which             Operation during the 1920s, and this could easily
-Crowley did not, being called away by Mathers to           be adapted for the Gaslight period.
-confront the Golden Dawn in London; Boleskine
+## Hexagram Ritual
 
-                                                   CHAPTER 2
+- Cost: 3 MP • Casting time: 1 round
 
-certain words are recited. Once upon the Astral Plane,               • Bind Enemy**
-the caster may initiate an opposed POW roll with any                 • Bless Blade*
-entity they encounter to escape its attention and pass               • Candle Communication**
-unnoticed. Thus, this spell can continue to “hide”                   • Chant of Thoth*
-the traveler throughout their astral journey, as long                • Circle of Warding**
-as they continue to win an opposed POW roll versus                   • Create Amulet**
-each entity from whom they wish to hide.                             • Divination** (spell)
-                                                                     • Dust of Suleiman*
-SHRIVELLING                                                          • Identify Spirit**
-                                                                     • Powder of Ibn-Ghazi* (makes astral entities
- • Cost: variable magic points; variable Sanity points                 temporarily visible, too)
- • Casting time: instantaneous                                       • Prinn’s Crux Ansata*
-                                                                     • Warding*
-Known in the Golden Dawn as the “Deadly Current of
-Will”, this is a powerful offensive spell causing physical            *See Call of Cthulhu: Keeper Rulebook.
-injury to a target. The caster invests as many magic                  **See The Grand Grimoire of Cthulhu Mythos Magic.
-points as desired, and that number halved in Sanity
-points. For the spell to take effect, the caster must win an
-opposed POW roll with the target, who must be visible
-to the caster. If successful, the target is subjected to a          MYTHOS TOMES
-sudden and terrifying blast of energy, causing their                Not all the standard Mythos texts and translations found
-flesh to blacken and wither. The target loses 1 hit point           in the Call of Cthulhu: Keeper Rulebook exist (yet) in the
-per magic point invested in the spell. At the Keeper’s              Gaslight era, although any book published by a British
-discretion, the first time this spell is cast against a             publisher after 1710 should be legally available in one
-human, and if the target suffers terrible injuries or dies          of the deposit libraries: the British Museum (London),
-as a result, the caster should make a Sanity roll (0/1D6            Cambridge University, the Advocates Library (Edinburgh),
-loss) in seeing the awfulness their spell has wrought.              the Bodleian (Oxford), and after 1801, Trinity College
-                                                                    (Dublin). If published between 1710–1836, the book can
-SWORD OF THE SPIRIT                                                 also be part of the university libraries of St. Andrews,
-                                                                    Edinburgh, Glasgow, and Aberdeen. Tomes and grimoires
- • Cost: 2 MP                                                       may show up in private collections as the Keeper sees fit.
- • Casting time: 5 minutes                                          See A Pile of Tomes (page 68) for some tomes that might
-                                                                    surface in such libraries and institutions.
-This spell is cast before the occultist enters the Astral
-Plane. It creates an astral blade for the duration of
-one astral journey. While the sword is invisible and                READING MYTHOS TOMES
-incorporeal on the Material Plane, it appears as a glowing          When an investigator gains access to a Mythos tome,
-sword of light on the Astral Plane, where it grants a Bonus         the Keeper should describe the cover and feel of the
-die to the wielder’s POW rolls in astral combat.                    book. The reader can swiftly ascertain whether the
-  This spell can be cast on the Astral Plane, although              tome is in a language they understand. A translator
-the casting time and cost are doubled.                              must assist if a book’s contents are in a language
-                                                                    unknown by the investigator. The Keeper should
-                                                                    decide the parts of the tome translated and the speed
-OTHER SPELLS                                                        and accuracy of the work.
-Unless the Keeper has their own plans regarding
-nefarious dealings among the Adepts of the Order,                   INITIAL READING
-the spells taught do not generally involve summoning                The next step is to make an initial reading, which can
-Mythos entities or creating monsters, but rather                    take as much or as little time as the Keeper wishes;
-concentrate on wards and protection. Suitable                       this may be minutes, hours, days, or weeks, depending
-(standard folk or Mythos) spells could include:                     on how the Keeper wants to shape the story. Whether
-                                                                    a “reading roll” is called for is up to the Keeper, who
- • Baneful Dust of Hermes Trismegistus**                            may choose to grant automatic success to those with a
- • Banishment of Yde Etad*                                          modicum of skill in the appropriate language.
+Taught to Adepts of the Second (or Inner) Order, this spell provides greater protection from astral entities. Cast before travel to the Astral Plane, and before entering the necessary trance (see Astral Projection, page 54), a hexagram (six-pointed star) is sketched in the air using a steel ritual knife while
 
-                                       OCCULT SECRETS
-                                     & THE GOLDEN DAWN
+## Occult Secrets
+& THE GOLDEN DAWN
 
-   To make a reading roll, the player makes an                   Cthulhu Mythos skill value. If the reader’s Cthulhu
-appropriate Language skill roll; the Keeper decides              Mythos skill is below the Mythos Rating of the book,
-on the roll’s difficulty level for reading the book              they gain Cthulhu Mythos skill points equal to the full
-based upon its age, form, and condition, although                study (CMF) number. If the reader’s Cthulhu Mythos
-Regular is the baseline. A book printed within the               skill is equal to or above the book’s Mythos rating,
-last century and in good condition would be of                   they only receive Cthulhu Mythos points equal to the
-Regular difficulty, while a handwritten work will                initial reading (CMI) number of the book.
-be Hard difficulty. The most challenging of ancient                Subsequent periods of full study may be undertaken,
-tomes, containing a mix of print and handwritten                 the difference being that each study takes twice as
-annotation, would be Extreme difficulty.                         long as the previous one (double all reading times).
-   If the investigator fails the reading roll, the reader        Cthulhu Mythos skill increases and Sanity point
-gets some inkling as to the books’ content but has               losses are applied in the same way. In this way a single
-failed to comprehend it; no Sanity points are lost, and          volume may be studied repeatedly over the years, but
-no Cthulhu Mythos skill is gained. The player may ask            each time taking progressively longer, and ultimately
-to push the roll, but must justify doing so, perhaps             with diminishing returns. Only one tome may be
-staying up all night reading or using reference books            studied at a time.
-as an aid to study. When thinking of consequences for
-failing a pushed reading roll, the Keeper should be              MYTHOS RATING
-creative and include Sanity point loss. If in no hurry,          Once a full study of a tome has been completed, the
-the reader may continue to examine the book without              percentile number given for its Mythos Rating also
-pushing the roll—the timing of the next reading roll is          quantify its usefulness as a reference book, perhaps
-at the Keeper’s discretion (perhaps once per week).              able to provide a fact about the Mythos or a Mythos
-   All Mythos tomes grant points in the Cthulhu                  entity that might be useful to the investigator’s current
-Mythos skill but cost Sanity. Each tome has two values           situation or line of research.
-for Cthulhu Mythos: CMI (Cthulhu Mythos Initial)—                   To research a specific piece of information, the
-how many Cthulhu Mythos points are given for an                  investigator spends 1D4 hours poring through the
-initial reading, and CMF (Cthulhu Mythos Full)—how               tome. The player then rolls 1D100: if the result is
-many points are granted for full study of the tome.              equal to or less than the book’s Mythos Rating, the
-The numbers for CMI and CMF are noted and divided                investigator finds the fact or an allusion to the fact
-by a slash, e.g., “+3/+6” meaning “CMI +3/CMF +6.”               (the Keeper can express the information as clearly or
-Once an investigator has made an initial reading, the            obscurely as desired); if the roll is failed, either the
-Keeper rewards them with the initial reading (CMI)               book does not hold the information, or the reader
-number, while also automatically deducting the Sanity            failed to locate it.
-cost of the tome (no Sanity roll is made).
-   As well as gaining Cthulhu Mythos skill points and            OTHER BENEFITS OF READING
-losing Sanity, an initial reading allows the reader to           Conducting a full study of a tome may grant an
-learn about the contents of book and gain some idea              increase in other skills as well as Cthulhu Mythos. The
-of what spells it might contain. They will also have a           reader automatically gains a skill tick for the language
-clear idea of how long it will take to complete a Full           in which the book is written, and so their skill in that
-Study of the book (following).                                   language may improve in the usual way during the
-                                                                 next investigator development phase. The Keeper
-FULL STUDY                                                       should determine whether a tome provides additional
-A full study of a Mythos tome is a comprehensive                 benefits, such as other skill increases (limited to +1D6
-reading, like studying an academic work or religious             to +1D10 skill points per skill), or else simply awarded
-text. This may involve repeated readings, comparative            as a skill tick to be rolled during the next investigator
-reading, use of reference works, note taking, and so             development phase. Other skills that may be improved
-on. No reading roll is required; if any reading roll             by reading Mythos tomes could include History,
-was required, it will have been made during the                  Archaeology, Anthropology, Occult, Astronomy, and
-initial reading.                                                 sciences like Chemistry, Biology, and Physics.
-  Such full study can take many months, and, at its
-conclusion, the reader must make a roll for Sanity
-loss appropriate for the tome. The tome’s Mythos
-Rating (following) is then compared with the reader’s
+## The Abramelin Ritual
 
-                                                  CHAPTER 2
+- Cost: 5 Magic Points per day; 2D10 Sanity • Casting time: 18 months
 
-LEARNING SPELLS                                                    away in isolation until the spell is mastered. When
-While any individual can learn a spell, studying the               thinking of consequences for failing a pushed roll, the
-Mythos is the last thing a person should do, since                 Keeper should be creative and include Sanity loss and
-increasing Mythos knowledge always brings the                      strange magical effects—both upon the investigator
-character closer to insanity—when the Mythos stakes                and their surroundings. If the investigator is in no
-its claim. Knowledge of a spell can be transferred in              hurry, they may continue to work on learning the spell
-three ways: from a Mythos tome, from another person,               without pushing the roll—the timing of the next INT
-or from a Mythos entity.                                           roll is at the Keeper’s discretion.
+Various factions of the Golden Dawn claimed to possess and utilize magical powers derived from magical texts, such as The Key of Solomon, with members of different factions accusing others of launching magical attacks and curses against them. Samuel Liddle MacGregor Mathers believed that Abramelin demons were responsible for troubles that plagued him during the translation of the text of The Sacred Magic of Abramelin the Mage (1897, translated from the 18th- century French edition), including the loss of half of the manuscript. One should note that Mather’s (and the French) text is incomplete, with only the older German and Hebrew copies considered complete— whether the English or French versions work as desired is left to the Keeper to decide. After 1898, Aleister Crowley spends a significant amount of time performing various rites in his flat (apartment) at 69 Chancery Lane, where he has two ritual rooms, one devoted to white magic and one devoted to black. After October 1899, he tries the full Abramelin Ritual at Boleskine House, on the banks of Loch Ness, Scotland. The Abramelin Ritual (or Operation) concerns a magical working to summon the caster’s “Holy Guardian Angel,” and thereby petition for the granting of some form of gift. An investigator interested in this exhaustive magical rite should be aware it is a major undertaking, requiring them to devote a year to prayer, fasting, and chastity (granting them a bonus die to the final roll to determine success or failure), and then six lunar months of complete solitude to perform the working, beginning on the first day after either Passover or Easter, depending on their religious background, and ending on the autumnal equinox. At this point, they should make a POW roll for the spell to succeed. The caster is cautioned that once they start the ritual proper, they must complete it—which Crowley did not, being called away by Mathers to confront the Golden Dawn in London; Boleskine
 
-LEARNING A SPELL FROM A MYTHOS TOME                                Learning a Spell from Another Person
-Following an initial reading of a tome, the Keeper can             Having learned a spell, a character may teach it to
-indicate the presence of and summarize the spells                  others. One-on-one teaching is quicker than learning
-contained within. The Keeper should not use the standard           from a book and, typically, a spell can be learned in one
-name of a spell, but instead use more imaginative                  week or less. Use the same rules as for learning a spell
-descriptions, like “Bring Forth the Vile Beast from the            from a book, bearing in mind that the process is faster.
-Darkest Place,” which adds to the atmosphere.
-  The investigator chooses which spell they wish to                Learning a Spell from a Mythos Entity
-study. Learning a spell can take hours, days, weeks,               At will, any intelligent Mythos entity might impart a
-or months, at the Keeper’s discretion and the needs                spell by means of thought transfer, dreams, or visions.
-of the scenario. Just as with reading a Mythos tome,               This method of learning is usually reserved for cultists.
-learning a spell may be taken up, put aside, and taken             Such an experience is disturbing and alienating,
-up again, as convenient. Usually, a roll is called for at          gnawing away at the character’s sanity—the Keeper
-this stage; however, the Keeper may choose to grant                should consider the level of Sanity loss (a minimum of
-automatic success, depending on the scenario.                      1D6 is suggested). Once the process is complete, the
-  If success is not automatic, the player should attempt           Keeper may require a successful INT roll to retain the
-a Hard INT roll to learn the spell; if failed, the spell is        knowledge of the spell or otherwise understand how
-not learned. The player may ask to push the roll, but              to perform the casting; if failed, the investigator can
-must justify doing so; for example, locking themselves             attempt another INT roll once per week.
+House’s subsequent unsavory reputation is sometimes attributed to this interrupted rite. The caster must now concoct the Oil of Abramelin, a mixture of cinnamon, myrrh, galangal, and olive oil (following a recipe for anointing oil given in Exodus), and must copy onto parchment a series of sacred talismans (magical-word squares). According to the instructions, the summoner then evokes and is challenged by four princes of evil, eight sub-princes, and 316 of their servants; these entities must be bound in the name of God— this is not likely to be something to play through in-game, and, instead, can be summed up by three opposed POW rolls:
 
-                              ATHENAEUMS AND MECHANICS’ INSTITUTES
-      Working-class investigators usually leave school             be donated to these institutes, so some strange
-      at age 10, but there are ways for them to self-              items may appear, unremarked, on the shelves.
-      educate. Athenaeums and Mechanics’ Institutes—                  By the end of the century, over 1,200 exist
-      sometimes called Literary and Scientif ic                    in towns and cities. Their large buildings
-      Institutes, Lyceums, Useful Knowledge Societies,             usually include a lecture theater, a library, and
-      or just Reading Rooms—are philanthropic                      a reading room. Some have various classrooms
-      foundations for the education of working-class               and laboratories, and possibly a small museum.
-      men. They are set up by public subscription                  Subscriptions for members typically cost 10s to £1
-      or by wealthy individuals either looking to                  per year. Public lectures for non-members cover
-      improve the skills of their local workforce or               subjects of topical interest, such as scientific
-      to memorialize themselves. By the 1880s, most                advances; so, a class of professional lecturers
-      allow female members. When someone dies it                   emerges who travel from institute to institute.
-      is not uncommon for their book collection to
+- A Regular POW roll: commensurate with the binding of 316 servant “devils.” • A Hard POW roll: to bind the eight sub-princes. • An Extreme POW roll: to bind the four “princes of evil.”
 
-                                    OCCULT SECRETS
-                                  & THE GOLDEN DAWN
+The result of this ritual is up to the Keeper, but it seems reasonable that Nyarlathotep—who is not holy, nor protective, nor angelic—could turn up in one of his more palatable disguises, to make use of the caster—who has demonstrated such determination and focus—in his ineffable schemes. Otherwise, the appearance of the caster’s “Holy Guardian Angel” should be a profound experience, with a Sanity roll (suggested 1D6/1D10 loss), and grant one single “wish” that must be personal to the caster, i.e., it cannot grant world peace or the destruction of the gods of the Mythos, but might grant a characteristic bump, fortune, or insight (certain useful knowledge or an increase in the Occult or Cthulhu Mythos skill). Such a boon should be in line with the scope and nature of the campaign and plot.
 
-                                                             hit points—manifesting as physical damage in a form
-                                                             chosen by the Keeper (e.g., cuts opening on the body,
-                                                             skin blistering, or blood running from the eyes).
-                                                                Spending magic points or sacrificing points of POW
-                 OCCULT BOOKS                                takes only the will of the owner. The spell caster’s
-    The ideas for information found in Mythos                essence or energy is channeled into powering the
-    tomes can apply to non-Mythos books as well.             spell. Magic points regenerate naturally, returning at
-    An occult book grants points to the Occult               one magic point per hour—the number of magic points
-    skill after being read. Some occult books may            cannot naturally regenerate to a value above one-fifth
-    include non-Mythos magic, such as folk or                of the character’s POW. Any loss of POW points while
-    Hermetic Spells (page 59).                               casting a spell is permanent, although means to acquire
-                                                             more POW do exist, see Gaining POW (page 68).
-                                                                Nearly all spells require the expenditure of magic
-                                                             points (and/or POW); otherwise, the spell does not
-                                                             activate and nothing happens. The time required to
-                                                             cast a spell is variable—it may be instantaneous, a
-CASTING A SPELL                                              few seconds, a minute, week, or longer. Usually, the
+Note: the scenario, “Saturnine Chalice,” found in Chaosium’s Dead Light and Other Dark Turns, specifically deals with an attempt at the Abramelin Operation during the 1920s, and this could easily be adapted for the Gaslight period.
 
-                                                                                                                        Casting a Spell
-Magic points are usually expended when casting a             caster must have complete freedom of movement since
-spell. An investigator begins the game with magic            gesture can be as important as the chant or vocalization
-points equal to one-fifth of their POW; however,             perhaps required. A casting roll—a Hard POW roll—
-cultists and powerful sorcerers often have larger            is required to successfully cast a newly-learned spell.
-pools of points from which to draw. Once out of magic        If successful, the spell works as described; if failed,
-points, any further expenditure comes directly from          nothing happens, although the caster may attempt to
+certain words are recited. Once upon the Astral Plane, the caster may initiate an opposed POW roll with any entity they encounter to escape its attention and pass unnoticed. Thus, this spell can continue to “hide” the traveler throughout their astral journey, as long as they continue to win an opposed POW roll versus each entity from whom they wish to hide.
 
-                                                                           CHAPTER 2
+## Shrivelling
 
-                                                                                       push the Hard POW roll. For a pushed attempt, the
-                                                                                       caster repays all the costs of the spell (magic points,
-                                                                                       Sanity, etc.), and if this pushed attempt fails, the
-                                            GAINING POW                                spell works but has additional dire consequences as
-                             When a character successfully casts a spell               determined by the Keeper.
-                             requiring an opposed POW roll, this creates                 Rather than push a spell casting, the character can
-                             a chance for the caster’s POW to increase                 try to relearn the spell and try again later. This usually
-                             through this “exercise.” If the caster wins               requires 2D6 days (or weeks) to relearn the spell and
-                             the opposed POW roll, a subsequent roll to                a Hard INT roll; if successful, the caster makes a Hard
-                             increase their POW may be attempted: roll                 POW roll to see if the spell works this time around.
-                             1D100, if the result is greater than the caster’s         While it takes longer, this more cautious approach
-                             POW (or is 96 or greater), the caster’s POW is            comes with less risk than pushing a casting.
-                             increased by +1D10 points permanently.                      Once a spell has been successfully cast (even if a
-                                For any Luck roll result of 01, POW can be             pushed roll was required to do so), subsequent uses
+- Cost: variable magic points; variable Sanity points • Casting time: instantaneous
+
+Known in the Golden Dawn as the “Deadly Current of Will”, this is a powerful offensive spell causing physical injury to a target. The caster invests as many magic points as desired, and that number halved in Sanity points. For the spell to take effect, the caster must win an opposed POW roll with the target, who must be visible to the caster. If successful, the target is subjected to a sudden and terrifying blast of energy, causing their flesh to blacken and wither. The target loses 1 hit point per magic point invested in the spell. At the Keeper’s discretion, the first time this spell is cast against a human, and if the target suffers terrible injuries or dies as a result, the caster should make a Sanity roll (0/1D6 loss) in seeing the awfulness their spell has wrought.
+
+## Sword Of The Spirit
+
+- Cost: 2 MP • Casting time: 5 minutes
+
+This spell is cast before the occultist enters the Astral Plane. It creates an astral blade for the duration of one astral journey. While the sword is invisible and incorporeal on the Material Plane, it appears as a glowing sword of light on the Astral Plane, where it grants a Bonus die to the wielder’s POW rolls in astral combat. This spell can be cast on the Astral Plane, although the casting time and cost are doubled.
+
+## Other Spells
+
+Unless the Keeper has their own plans regarding nefarious dealings among the Adepts of the Order, the spells taught do not generally involve summoning Mythos entities or creating monsters, but rather concentrate on wards and protection. Suitable (standard folk or Mythos) spells could include:
+
+- Baneful Dust of Hermes Trismegistus** • Banishment of Yde Etad*
+
+- Bind Enemy** • Bless Blade* • Candle Communication** • Chant of Thoth* • Circle of Warding** • Create Amulet** • Divination** (spell) • Dust of Suleiman* • Identify Spirit** • Powder of Ibn-Ghazi* (makes astral entities temporarily visible, too) • Prinn’s Crux Ansata* • Warding*
+
+- See Call of Cthulhu: Keeper Rulebook. **See The Grand Grimoire of Cthulhu Mythos Magic.
+
+## Mythos Tomes
+
+Not all the standard Mythos texts and translations found in the Call of Cthulhu: Keeper Rulebook exist (yet) in the Gaslight era, although any book published by a British publisher after 1710 should be legally available in one of the deposit libraries: the British Museum (London), Cambridge University, the Advocates Library (Edinburgh), the Bodleian (Oxford), and after 1801, Trinity College (Dublin). If published between 1710–1836, the book can also be part of the university libraries of St. Andrews, Edinburgh, Glasgow, and Aberdeen. Tomes and grimoires may show up in private collections as the Keeper sees fit. See A Pile of Tomes (page 68) for some tomes that might surface in such libraries and institutions.
+
+## Reading Mythos Tomes
+
+When an investigator gains access to a Mythos tome, the Keeper should describe the cover and feel of the book. The reader can swiftly ascertain whether the tome is in a language they understand. A translator must assist if a book’s contents are in a language unknown by the investigator. The Keeper should decide the parts of the tome translated and the speed and accuracy of the work.
+
+## Initial Reading
+The next step is to make an initial reading, which can take as much or as little time as the Keeper wishes; this may be minutes, hours, days, or weeks, depending on how the Keeper wants to shape the story. Whether a “reading roll” is called for is up to the Keeper, who may choose to grant automatic success to those with a modicum of skill in the appropriate language.
+
+## Occult Secrets
+& THE GOLDEN DAWN
+
+To make a reading roll, the player makes an appropriate Language skill roll; the Keeper decides on the roll’s difficulty level for reading the book based upon its age, form, and condition, although Regular is the baseline. A book printed within the last century and in good condition would be of Regular difficulty, while a handwritten work will be Hard difficulty. The most challenging of ancient tomes, containing a mix of print and handwritten annotation, would be Extreme difficulty. If the investigator fails the reading roll, the reader gets some inkling as to the books’ content but has failed to comprehend it; no Sanity points are lost, and no Cthulhu Mythos skill is gained. The player may ask to push the roll, but must justify doing so, perhaps staying up all night reading or using reference books as an aid to study. When thinking of consequences for failing a pushed reading roll, the Keeper should be creative and include Sanity point loss. If in no hurry, the reader may continue to examine the book without pushing the roll—the timing of the next reading roll is at the Keeper’s discretion (perhaps once per week). All Mythos tomes grant points in the Cthulhu Mythos skill but cost Sanity. Each tome has two values for Cthulhu Mythos: CMI (Cthulhu Mythos Initial)— how many Cthulhu Mythos points are given for an initial reading, and CMF (Cthulhu Mythos Full)—how many points are granted for full study of the tome. The numbers for CMI and CMF are noted and divided by a slash, e.g., “+3/+6” meaning “CMI +3/CMF +6.” Once an investigator has made an initial reading, the Keeper rewards them with the initial reading (CMI) number, while also automatically deducting the Sanity cost of the tome (no Sanity roll is made). As well as gaining Cthulhu Mythos skill points and losing Sanity, an initial reading allows the reader to learn about the contents of book and gain some idea of what spells it might contain. They will also have a clear idea of how long it will take to complete a Full Study of the book (following).
+
+## Full Study
+A full study of a Mythos tome is a comprehensive reading, like studying an academic work or religious text. This may involve repeated readings, comparative reading, use of reference works, note taking, and so on. No reading roll is required; if any reading roll was required, it will have been made during the initial reading. Such full study can take many months, and, at its conclusion, the reader must make a roll for Sanity loss appropriate for the tome. The tome’s Mythos Rating (following) is then compared with the reader’s
+
+Cthulhu Mythos skill value. If the reader’s Cthulhu Mythos skill is below the Mythos Rating of the book, they gain Cthulhu Mythos skill points equal to the full study (CMF) number. If the reader’s Cthulhu Mythos skill is equal to or above the book’s Mythos rating, they only receive Cthulhu Mythos points equal to the initial reading (CMI) number of the book. Subsequent periods of full study may be undertaken, the difference being that each study takes twice as long as the previous one (double all reading times). Cthulhu Mythos skill increases and Sanity point losses are applied in the same way. In this way a single volume may be studied repeatedly over the years, but each time taking progressively longer, and ultimately with diminishing returns. Only one tome may be studied at a time.
+
+## Mythos Rating
+Once a full study of a tome has been completed, the percentile number given for its Mythos Rating also quantify its usefulness as a reference book, perhaps able to provide a fact about the Mythos or a Mythos entity that might be useful to the investigator’s current situation or line of research. To research a specific piece of information, the investigator spends 1D4 hours poring through the tome. The player then rolls 1D100: if the result is equal to or less than the book’s Mythos Rating, the investigator finds the fact or an allusion to the fact (the Keeper can express the information as clearly or obscurely as desired); if the roll is failed, either the book does not hold the information, or the reader failed to locate it.
+
+## Other Benefits Of Reading
+Conducting a full study of a tome may grant an increase in other skills as well as Cthulhu Mythos. The reader automatically gains a skill tick for the language in which the book is written, and so their skill in that language may improve in the usual way during the next investigator development phase. The Keeper should determine whether a tome provides additional benefits, such as other skill increases (limited to +1D6 to +1D10 skill points per skill), or else simply awarded as a skill tick to be rolled during the next investigator development phase. Other skills that may be improved by reading Mythos tomes could include History, Archaeology, Anthropology, Occult, Astronomy, and sciences like Chemistry, Biology, and Physics.
+
+## Learning Spells
+
+While any individual can learn a spell, studying the Mythos is the last thing a person should do, since increasing Mythos knowledge always brings the character closer to insanity—when the Mythos stakes its claim. Knowledge of a spell can be transferred in three ways: from a Mythos tome, from another person, or from a Mythos entity.
+
+## Learning A Spell From A Mythos Tome
+Following an initial reading of a tome, the Keeper can indicate the presence of and summarize the spells contained within. The Keeper should not use the standard name of a spell, but instead use more imaginative descriptions, like “Bring Forth the Vile Beast from the Darkest Place,” which adds to the atmosphere. The investigator chooses which spell they wish to study. Learning a spell can take hours, days, weeks, or months, at the Keeper’s discretion and the needs of the scenario. Just as with reading a Mythos tome, learning a spell may be taken up, put aside, and taken up again, as convenient. Usually, a roll is called for at this stage; however, the Keeper may choose to grant automatic success, depending on the scenario. If success is not automatic, the player should attempt a Hard INT roll to learn the spell; if failed, the spell is not learned. The player may ask to push the roll, but must justify doing so; for example, locking themselves
+
+## Athenaeums And Mechanics’ Institutes
+
+Working-class investigators usually leave school at age 10, but there are ways for them to self- educate. Athenaeums and Mechanics’ Institutes— sometimes called Literary and Scientific Institutes, Lyceums, Useful Knowledge Societies, or just Reading Rooms—are philanthropic foundations for the education of working-class men. They are set up by public subscription or by wealthy individuals either looking to improve the skills of their local workforce or to memorialize themselves. By the 1880s, most allow female members. When someone dies it is not uncommon for their book collection to
+
+away in isolation until the spell is mastered. When thinking of consequences for failing a pushed roll, the Keeper should be creative and include Sanity loss and strange magical effects—both upon the investigator and their surroundings. If the investigator is in no hurry, they may continue to work on learning the spell without pushing the roll—the timing of the next INT roll is at the Keeper’s discretion.
+
+Learning a Spell from Another Person Having learned a spell, a character may teach it to others. One-on-one teaching is quicker than learning from a book and, typically, a spell can be learned in one week or less. Use the same rules as for learning a spell from a book, bearing in mind that the process is faster.
+
+Learning a Spell from a Mythos Entity At will, any intelligent Mythos entity might impart a spell by means of thought transfer, dreams, or visions. This method of learning is usually reserved for cultists. Such an experience is disturbing and alienating, gnawing away at the character’s sanity—the Keeper should consider the level of Sanity loss (a minimum of 1D6 is suggested). Once the process is complete, the Keeper may require a successful INT roll to retain the knowledge of the spell or otherwise understand how to perform the casting; if failed, the investigator can attempt another INT roll once per week.
+
+be donated to these institutes, so some strange items may appear, unremarked, on the shelves. By the end of the century, over 1,200 exist in towns and cities. Their large buildings usually include a lecture theater, a library, and a reading room. Some have various classrooms and laboratories, and possibly a small museum. Subscriptions for members typically cost 10s to £1 per year. Public lectures for non-members cover subjects of topical interest, such as scientific advances; so, a class of professional lecturers emerges who travel from institute to institute.
+
+## Occult Secrets
+& THE GOLDEN DAWN
+
+## Occult Books
+
+The ideas for information found in Mythos tomes can apply to non-Mythos books as well. An occult book grants points to the Occult skill after being read. Some occult books may include non-Mythos magic, such as folk or Hermetic Spells (page 59).
+
+## Casting A Spell
+
+Magic points are usually expended when casting a spell. An investigator begins the game with magic points equal to one-fifth of their POW; however, cultists and powerful sorcerers often have larger pools of points from which to draw. Once out of magic points, any further expenditure comes directly from
+
+hit points—manifesting as physical damage in a form chosen by the Keeper (e.g., cuts opening on the body, skin blistering, or blood running from the eyes). Spending magic points or sacrificing points of POW takes only the will of the owner. The spell caster’s essence or energy is channeled into powering the spell. Magic points regenerate naturally, returning at one magic point per hour—the number of magic points cannot naturally regenerate to a value above one-fifth of the character’s POW. Any loss of POW points while casting a spell is permanent, although means to acquire more POW do exist, see Gaining POW (page 68). Nearly all spells require the expenditure of magic points (and/or POW); otherwise, the spell does not activate and nothing happens. The time required to cast a spell is variable—it may be instantaneous, a few seconds, a minute, week, or longer. Usually, the caster must have complete freedom of movement since gesture can be as important as the chant or vocalization perhaps required. A casting roll—a Hard POW roll— is required to successfully cast a newly-learned spell. If successful, the spell works as described; if failed, nothing happens, although the caster may attempt to
+
+Casting a Spell
+
+## Gaining Pow
+
+When a character successfully casts a spell requiring an opposed POW roll, this creates a chance for the caster’s POW to increase through this “exercise.” If the caster wins the opposed POW roll, a subsequent roll to increase their POW may be attempted: roll 1D100, if the result is greater than the caster’s POW (or is 96 or greater), the caster’s POW is increased by +1D10 points permanently. For any Luck roll result of 01, POW can be said to have been exercised: roll 1D100, if the result is greater than the character’s POW (or is 96 or greater), the character’s POW increases by +1D10 points permanently. Lastly, the character may arrange for a gift of POW points from a Mythos entity, or else traded in some fashion. This type of exchange is usually reserved for cultists rather than investigators.
+
 Knowledge Comes at a Price
 
-                             said to have been exercised: roll 1D100, if the           do not require another casting roll; the caster can
-                             result is greater than the character’s POW                now perform the spell whenever they like. Non-
-                             (or is 96 or greater), the character’s POW                player characters and monsters do not need to make
-                             increases by +1D10 points permanently.                    casting rolls.
-                                Lastly, the character may arrange for a gift of
-                             POW points from a Mythos entity, or else traded
-                             in some fashion. This type of exchange is usually         A PILE OF TOMES
-                             reserved for cultists rather than investigators.          The following tomes detail some occult and Mythos books
-                                                                                       that could be available in the Gaslight era—this is not an
-                                                                                       exhaustive list. Some are reasonably easy to find in various
+push the Hard POW roll. For a pushed attempt, the caster repays all the costs of the spell (magic points, Sanity, etc.), and if this pushed attempt fails, the spell works but has additional dire consequences as determined by the Keeper. Rather than push a spell casting, the character can try to relearn the spell and try again later. This usually requires 2D6 days (or weeks) to relearn the spell and a Hard INT roll; if successful, the caster makes a Hard POW roll to see if the spell works this time around. While it takes longer, this more cautious approach comes with less risk than pushing a casting. Once a spell has been successfully cast (even if a pushed roll was required to do so), subsequent uses do not require another casting roll; the caster can now perform the spell whenever they like. Non- player characters and monsters do not need to make casting rolls.
 
-                                        OCCULT SECRETS
-                                      & THE GOLDEN DAWN
+## A Pile Of Tomes
 
-institutions or booksellers, while others are much harder.
-Note that the suggested spells listed can be referenced in
+The following tomes detail some occult and Mythos books that could be available in the Gaslight era—this is not an exhaustive list. Some are reasonably easy to find in various
 
-                                                                                                                           Amidst the Greenwood Folk
-Chaosium’s The Grand Grimoire of Cthulhu Mythos Magic.
+## Occult Secrets
+& THE GOLDEN DAWN
 
-AGONIES AND DELIRIUMS
-Alleged to be the accounts of the wizard Sunda-lon,
-as gathered by the enigmatic R. S. Scarwound and
-privately published in Boston, USA. The text is far-
-ranging, detailing Sunda-lon’s opinions and theories
-concerning magic, various Mythos entities, and the
-wizard’s life in the prehistoric land of Mu. Contains
-many mentions of a cult originally formed in Mu
-called the Smothering Hand, which Scarwound states
-in his accompanying notes continues to operate to
-this day in furtherance of a “great work” to hasten the
-“Time of Arrival” (whatever that may mean). Copies
-are in the Bodleian Library (Oxford) and the library
-of Edinburgh University.
+institutions or booksellers, while others are much harder. Note that the suggested spells listed can be referenced in Chaosium’s The Grand Grimoire of Cthulhu Mythos Magic.
 
-Agonies and Deliriums, English, by Sunda-lon, 1785
- • Sanity Loss: 1D8
- • Cthulhu Mythos: +2/+6 percentiles
- • Mythos Rating: 32
- • Study: 24 weeks
- • Suggested Spells: Call Hastur, Cast Out the Devil,
-   Contact Cthulhu, Create Self-Ward, Drain Youth,                • Suggested Spells: Call Pan (Contact Shub-
-   Implant Fear, Summon/Bind Deep One; others as                    Niggurath), Come and See Me, Command Animal
-   desired by the Keeper.                                           (Fox), Summon/Bind Dark Young, Touch of Decay,
-                                                                    Warding; others as desired by the Keeper.
-AMIDST THE GREENWOOD FOLK
-Written by Jerome McClusky, Amidst the Greenwood                  APPORTIONS OF INFINITY
-Folk is a part-journal, part-bestiary describing the              A rare volume believed to have originated in Italy
-English author’s encounters with “woodland beings”                in 1624 as Proporzioni dell’infinito and translated
-over the course of his life. Pays particular attention            into English in 1708 by an unknown hand. The text
-to woodland rituals, the Great God Pan, the Dark                  theorizes about Cthulhu and that being’s passage
-Goat of the Woods, “country spirits” said to dwell in             to Earth, as well as discussing Cthulhu’s children,
-the land, and how humanity must cast off modernity                notably Ghatanothoa, and various magical means of
-to reclaim the Old Ways. McClusky writes about                    travel beyond this planet. Occultists and booksellers
-encountering Pan and losing six months’ worth of                  may have a difficult time tracking this tome down.
-memories thereafter, and he goes on to warn the
-reader to stay clear of the dark hearts of England’s              Apportions of Infinity, English, author and
-ancient woodlands lest they fall under the sway of                translator unknown, 1708
-the “whispering voices” therein. Available at the                  • Sanity Loss: 1D10+1
-legal deposit libraries, although for some unknown                 • Cthulhu Mythos: +3/+8 percentiles
-reason, some of these copies have disappeared.                     • Mythos Rating: 33
-                                                                   • Study: 42 weeks
-Amidst the Greenwood Folk, English, by Jerome                      • Suggested Spells: Brew Space-Mead, Contact
-McClusky, 1872                                                       Cthulhu, Contact Deep One, Contact Hound of
- • Sanity Loss: 1D6                                                  Tindalos, Gate, Gate of Dreams, Momoy Ritual, Solar
- • Cthulhu Mythos: +2/+4 percentiles                                 Gaze, Summon Dimensional Shambler, Temporal Rip;
- • Mythos Rating: 18                                                 others as desired by the Keeper.
- • Study: 9 weeks
+## Agonies And Deliriums
+Alleged to be the accounts of the wizard Sunda-lon, as gathered by the enigmatic R. S. Scarwound and privately published in Boston, USA. The text is far- ranging, detailing Sunda-lon’s opinions and theories concerning magic, various Mythos entities, and the wizard’s life in the prehistoric land of Mu. Contains many mentions of a cult originally formed in Mu called the Smothering Hand, which Scarwound states in his accompanying notes continues to operate to this day in furtherance of a “great work” to hasten the “Time of Arrival” (whatever that may mean). Copies are in the Bodleian Library (Oxford) and the library of Edinburgh University.
 
-                                                                           CHAPTER 2
+Agonies and Deliriums, English, by Sunda-lon, 1785 • Sanity Loss: 1D8 • Cthulhu Mythos: +2/+6 percentiles • Mythos Rating: 32 • Study: 24 weeks • Suggested Spells: Call Hastur, Cast Out the Devil, Contact Cthulhu, Create Self-Ward, Drain Youth, Implant Fear, Summon/Bind Deep One; others as desired by the Keeper.
 
-                                                                                             • Suggested Spells: Chant of Thoth, Contact Star-
-                                                                                               Spawn of Cthulhu, Contact Deity: Cthulhu, Contact
-                                                                                               Deity: Cythulos, Elder Sign, Gate, Voorish Sign,
-                                                                                               Wrack; others as desired by the Keeper. Note that
-                                                                                               investigators can learn a maximum of one spell from
-                                                                                               this tome per reading.
+## Amidst The Greenwood Folk
+Written by Jerome McClusky, Amidst the Greenwood Folk is a part-journal, part-bestiary describing the English author’s encounters with “woodland beings” over the course of his life. Pays particular attention to woodland rituals, the Great God Pan, the Dark Goat of the Woods, “country spirits” said to dwell in the land, and how humanity must cast off modernity to reclaim the Old Ways. McClusky writes about encountering Pan and losing six months’ worth of memories thereafter, and he goes on to warn the reader to stay clear of the dark hearts of England’s ancient woodlands lest they fall under the sway of the “whispering voices” therein. Available at the legal deposit libraries, although for some unknown reason, some of these copies have disappeared.
 
-                                                                                            BLACK BOOK OF COSTERNULUS (A.K.A.
-                                                                                            SCHWARZES BUCH VON COSTERNULUS)
-                                                                                            An alleged transcription of the wisdom of the self-
-                                                                                            proclaimed wizard of Cologne. The tome purports to
-                                                                                            shed light on the entity called Ghatanothoa and its
-                                                                                            human cult, said to have been in operation in Europe
-                                                                                            during the 15th and 16th centuries. One chapter focuses
-                                                                                            on the interpretation of dreams sent by Cthulhu,
+Amidst the Greenwood Folk, English, by Jerome McClusky, 1872 • Sanity Loss: 1D6 • Cthulhu Mythos: +2/+4 percentiles • Mythos Rating: 18 • Study: 9 weeks
+
+Amidst the Greenwood Folk
+
+- Suggested Spells: Call Pan (Contact Shub- Niggurath), Come and See Me, Command Animal (Fox), Summon/Bind Dark Young, Touch of Decay, Warding; others as desired by the Keeper.
+
+## Apportions Of Infinity
+A rare volume believed to have originated in Italy in 1624 as Proporzioni dell’infinito and translated into English in 1708 by an unknown hand. The text theorizes about Cthulhu and that being’s passage to Earth, as well as discussing Cthulhu’s children, notably Ghatanothoa, and various magical means of travel beyond this planet. Occultists and booksellers may have a difficult time tracking this tome down.
+
+Apportions of Infinity, English, author and translator unknown, 1708
+
+- Sanity Loss: 1D10+1 • Cthulhu Mythos: +3/+8 percentiles • Mythos Rating: 33 • Study: 42 weeks • Suggested Spells: Brew Space-Mead, Contact Cthulhu, Contact Deep One, Contact Hound of Tindalos, Gate, Gate of Dreams, Momoy Ritual, Solar Gaze, Summon Dimensional Shambler, Temporal Rip; others as desired by the Keeper.
+
 Arricurals of Passing
 
-                                                                                            while another examines the Eye of Intoxicating Tears,
-                                                                                            otherwise known as Cymaeghi. Rumors surface
-                                                                                            from time to time that a copy is held in the reserved
-                                                                                            collection of the British Museum.
+## Arricurals Of Passing
+A puzzlingly complex book whose title makes little sense. Written by Diatab, it appears to be an assortment of random entries without cohesion or meaning, leaving most readers confused with what they consider to be gobbledygook. It is only through repeated readings that meaning begins to form from the text. Some scholars believe the text contains descriptions on the manifestations of an entity called Cythulos, as well as its apparent connections to Yog- Sothoth, Azathoth, and something called the Hungry Void. One of the more easily read sections pertains to the use of sigils, going beyond protection and into the use of sigils of power for summoning rituals and various other enchantments. It is quite possible that the text contains further information pertaining to other aspects of the Mythos, as the text seemingly possesses a multitude of layers, of which only a few have been discovered. It is rare to find a copy of this tome on the market, as it is much sought after by certain types of collectors, and while Durham Cathedral Library is said to have had it on its shelves, that volume can no longer be found.
 
-                                                                                            Black Book of Costernulus, English transcription from the
-                                                                                            German, by Costernulus, 1587
-                                                                                             • Sanity Loss: 1D8+2
-                                                                                             • Cthulhu Mythos: +3/+7 percentiles
-                                                                                             • Mythos Rating: 30
-                        ARRICURALS OF PASSING                                                • Study: 28 weeks
-                        A puzzlingly complex book whose title makes little sense.            • Suggested Spells: Bless Blade, Body Warping of
-                        Written by Diatab, it appears to be an assortment of random            Gorgoroth, Brew Space Mead, Contact Cymaeghi,
-                        entries without cohesion or meaning, leaving most readers              Dread Curse of Azathoth, Voorish Sign; others as
-                        confused with what they consider to be gobbledygook. It                desired by the Keeper.
-                        is only through repeated readings that meaning begins
-                        to form from the text. Some scholars believe the text               BOOK OF DZYAN
-                        contains descriptions on the manifestations of an entity            The Book of Dzyan is intimately bound up with Madame
-                        called Cythulos, as well as its apparent connections to Yog-        Blavatsky and the Theosophical Society, through
-                        Sothoth, Azathoth, and something called the Hungry Void.            whom the world learned of the existence of this tome.
-                           One of the more easily read sections pertains                    Blavatsky claimed to have seen the original in Tibet,
-                        to the use of sigils, going beyond protection and                   where it is held by the Mahatmas, but she “received”
-                        into the use of sigils of power for summoning                       the text during trances in which she was allowed to
-                        rituals and various other enchantments. It is quite                 read it, and from that transcribe it into English; this
-                        possible that the text contains further information                 formed the basis for the two volumes of The Secret
-                        pertaining to other aspects of the Mythos, as the                   Doctrine (begun 1879 in India, published 1888),
-                        text seemingly possesses a multitude of layers, of                  which discourses upon the pre-history of the world,
-                        which only a few have been discovered. It is rare to                the Root Races of humanity, and the cosmic cycles of
-                        find a copy of this tome on the market, as it is much               reincarnation, and is widely available from bookshops
-                        sought after by certain types of collectors, and while              and from the Theosophical Society, after 1888.
-                        Durham Cathedral Library is said to have had it on                    The true Book of Dzyan is prehistoric, possibly
-                        its shelves, that volume can no longer be found.                    Atlantean in origin, and written in the unknown
-                                                                                            Senzar language upon dried leaves—some say merely
-                        Arricurals of Passing, English, by Diatab, 1656                     touching it is enough to access information from its
-                         • Sanity Loss: 2D8                                                 pages. Investigators wanting to read the original will
-                         • Cthulhu Mythos: +4/+8 percentiles                                have to travel to Tibet, either physically or astrally,
-                         • Mythos Rating: 36                                                and negotiate with the Mahatmas. Madame Blavatsky
-                         • Study: 32 weeks                                                  has the sole English translation, in manuscript form.
+Arricurals of Passing, English, by Diatab, 1656 • Sanity Loss: 2D8 • Cthulhu Mythos: +4/+8 percentiles • Mythos Rating: 36 • Study: 32 weeks
 
-                                                         OCCULT SECRETS
-                                                       & THE GOLDEN DAWN
+- Suggested Spells: Chant of Thoth, Contact Star- Spawn of Cthulhu, Contact Deity: Cthulhu, Contact Deity: Cythulos, Elder Sign, Gate, Voorish Sign, Wrack; others as desired by the Keeper. Note that investigators can learn a maximum of one spell from this tome per reading.
 
-                                                                                                                                               Conspiracies of Yeal
+## Black Book Of Costernulus (A.K.A.
+## Schwarzes Buch Von Costernulus)
+An alleged transcription of the wisdom of the self- proclaimed wizard of Cologne. The tome purports to shed light on the entity called Ghatanothoa and its human cult, said to have been in operation in Europe during the 15th and 16th centuries. One chapter focuses on the interpretation of dreams sent by Cthulhu, while another examines the Eye of Intoxicating Tears, otherwise known as Cymaeghi. Rumors surface from time to time that a copy is held in the reserved collection of the British Museum.
+
+Black Book of Costernulus, English transcription from the German, by Costernulus, 1587 • Sanity Loss: 1D8+2 • Cthulhu Mythos: +3/+7 percentiles • Mythos Rating: 30 • Study: 28 weeks • Suggested Spells: Bless Blade, Body Warping of Gorgoroth, Brew Space Mead, Contact Cymaeghi, Dread Curse of Azathoth, Voorish Sign; others as desired by the Keeper.
+
+## Book Of Dzyan
+The Book of Dzyan is intimately bound up with Madame Blavatsky and the Theosophical Society, through whom the world learned of the existence of this tome. Blavatsky claimed to have seen the original in Tibet, where it is held by the Mahatmas, but she “received” the text during trances in which she was allowed to read it, and from that transcribe it into English; this formed the basis for the two volumes of The Secret Doctrine (begun 1879 in India, published 1888), which discourses upon the pre-history of the world, the Root Races of humanity, and the cosmic cycles of reincarnation, and is widely available from bookshops and from the Theosophical Society, after 1888. The true Book of Dzyan is prehistoric, possibly Atlantean in origin, and written in the unknown Senzar language upon dried leaves—some say merely touching it is enough to access information from its pages. Investigators wanting to read the original will have to travel to Tibet, either physically or astrally, and negotiate with the Mahatmas. Madame Blavatsky has the sole English translation, in manuscript form.
+
+## Occult Secrets
+& THE GOLDEN DAWN
+
 Book of Eibon
 
-                Book of Dzyan, Atlantean (English translation 1870s),               Book of Eibon, English, translator unknown, 15th century
-                author unknown, reputedly of ancient origin                          • Sanity Loss: 2D4
-                 • Sanity Loss: 1D6                                                  • Cthulhu Mythos: +3/+8 percentiles
-                 • Cthulhu Mythos: +3/+6 percentiles                                 • Mythos Rating: 33
-                 • Mythos Rating: 27                                                 • Study: 32 weeks
-                 • Study: 14 weeks                                                   • Suggested Spells: Call/Dismiss Azathoth, Contact
-                 • Suggested Spells: Summon/Bind Dark Young,                           Formless Spawn of Zhothaqquah (Formless Spawn),
-                   Summon/Bind Dimensional Shambler, Contact Deity                     Contact Deity: Kthulhut (Cthulhu), Contact
-                   (Cthulhu); others as desired by the Keeper.                         Deity: Yok Zothoth (Yog-Sothoth), Contact Deity:
-                                                                                       Zhothaqquah (Tsathoggua), Create Gate, Create Mist
-                The Secret Doctrine, English, by Madame Helena                         of R’lyeh, Enchant Knife, Wither Limb; others as
-                Blavatsky, 1888                                                        desired by the Keeper.
-                 • No Cthulhu Mythos gain, Sanity loss, or spells
-                 • Study: 6 weeks                                                   Liber Ivonis, Latin, translated by Caius Phillipus
-                 • Other: Occult +10%                                               Faber, 9th century
-                                                                                     • Sanity Loss: 2D4
-                BOOK OF EIBON                                                        • Cthulhu Mythos: +4/+9 percentiles
-                Said to be written by the mysterious wizard Eibon in                 • Mythos Rating: 39
-                prehistory, this tome describes the wizard’s life and                • Study: 36 weeks
-                travels, including his journeys beyond this time and                 • Suggested Spells: Call/Dismiss Azathoth, Contact
-                planet, as well as various summoning and binding                       Formless Spawn of Zhothaqquah (Formless Spawn),
-                rituals, and observations concerning numerous                          Contact Deity: Kthulhut (Cthulhu), Contact Deity: Yok
-                Mythos entities.                                                       Zothoth (Yog-Sothoth), Contact Deity: Zhothaqquah
-                   There are two known volumes held in British                         (Tsathoggua), Create Barrier of Naach-Tith, Create
-                institutions: a copy of the 15th-century English translation           Gate, Create Mist of R’lyeh, Enchant Knife, Voorish
-                rests in Marsh’s Library, Dublin, while a copy of the 9th-             Sign, Wither Limb; others as desired by the Keeper.
-                century Latin version, known as Liber Ivonis, is among
-                the chained volumes in the Hereford Cathedral Library.
+Book of Dzyan, Atlantean (English translation 1870s), author unknown, reputedly of ancient origin • Sanity Loss: 1D6 • Cthulhu Mythos: +3/+6 percentiles • Mythos Rating: 27 • Study: 14 weeks • Suggested Spells: Summon/Bind Dark Young, Summon/Bind Dimensional Shambler, Contact Deity (Cthulhu); others as desired by the Keeper.
 
-                                                                              CHAPTER 2
+The Secret Doctrine, English, by Madame Helena Blavatsky, 1888 • No Cthulhu Mythos gain, Sanity loss, or spells • Study: 6 weeks • Other: Occult +10%
+
+## Book Of Eibon
+Said to be written by the mysterious wizard Eibon in prehistory, this tome describes the wizard’s life and travels, including his journeys beyond this time and planet, as well as various summoning and binding rituals, and observations concerning numerous Mythos entities. There are two known volumes held in British institutions: a copy of the 15th-century English translation rests in Marsh’s Library, Dublin, while a copy of the 9th- century Latin version, known as Liber Ivonis, is among the chained volumes in the Hereford Cathedral Library.
+
+Conspiracies of Yeal
+
+Book of Eibon, English, translator unknown, 15th century • Sanity Loss: 2D4 • Cthulhu Mythos: +3/+8 percentiles • Mythos Rating: 33 • Study: 32 weeks • Suggested Spells: Call/Dismiss Azathoth, Contact Formless Spawn of Zhothaqquah (Formless Spawn), Contact Deity: Kthulhut (Cthulhu), Contact Deity: Yok Zothoth (Yog-Sothoth), Contact Deity: Zhothaqquah (Tsathoggua), Create Gate, Create Mist of R’lyeh, Enchant Knife, Wither Limb; others as desired by the Keeper.
+
+Liber Ivonis, Latin, translated by Caius Phillipus Faber, 9th century • Sanity Loss: 2D4 • Cthulhu Mythos: +4/+9 percentiles • Mythos Rating: 39 • Study: 36 weeks • Suggested Spells: Call/Dismiss Azathoth, Contact Formless Spawn of Zhothaqquah (Formless Spawn), Contact Deity: Kthulhut (Cthulhu), Contact Deity: Yok Zothoth (Yog-Sothoth), Contact Deity: Zhothaqquah (Tsathoggua), Create Barrier of Naach-Tith, Create Gate, Create Mist of R’lyeh, Enchant Knife, Voorish Sign, Wither Limb; others as desired by the Keeper.
+
 Gospels of the Inner Void
 
-                                                                                                                                                         Instollar Daemonical
-                                                                                              London. Many of the poems concern Mythos entities,
-                            CONSPIRACIES OF YEAL                                              along with their habits and desires, with particular
-                            Privately published, a limited number of copies                   attention given to the Elder God Nodens and to
-                            remain, with many destroyed due to its dark subject               nightgaunts. Investigators can find copies in the
-                            matter. This is a diatribe against life and humanity by           libraries of Trinity College, Dublin, and the University
-                            a person known only as Yeal. Within a bitter, often               of St. Andrews, Scotland.
-                            vile, text are numerous mentions of the Mythos, the
-                            dark places of Earth’s Dreamlands, and the certain                Gospels of the Inner Void, English, by Edgar Hark-
-                            doom soon to be visited on this planet. Makes specific            ness, 1793
-                            mention of the entity Groth-Golka and describes at                 • Sanity Loss: 1D4
-                            length the process to become a servant of Hastur the               • Cthulhu Mythos: +1/+3 percentiles
-                            Unspeakable. Highly sought by serious occultists, this             • Mythos Rating: 12
-                            exceedingly rare tome fetched a high price the few                 • Study: 8 weeks
-                            times it has come onto the collectors’ market.                     • Suggested Spells: Contact Nodens, Summon/Bind
-                                                                                                 Nightgaunt; others as desired by the Keeper.
-                            Conspiracies of Yeal, English, by Yeal, 1803
-                             • Sanity Loss: 2D8                                               ILLUMINATOS COSMIQUES
-                             • Cthulhu Mythos: +5/+10 percentiles                             Written by Fedele Sepulcri and originally published in
-                             • Mythos Rating: 32                                              Italian as Illuminatos Cosmica in 1698, this 1742 French
-                             • Study: 37 weeks                                                translation is somewhat easier to find. The text of this
-                             • Suggested Spells: Consume Memories, Corruption                 large volume consists of many chapters on esoteric
-                               of the Sacred, Dho Formula, Dread Curse of Azathoth,           subjects ranging from magical rites to supernatural
-                               Drown Mind, Steal Life, Steal Life’s Blood, Unspeakable        creatures of the Middle East. Running throughout
-                               Promise; others as desired by the Keeper.                      the text is a discussion of the Arab world, drawn from
-                                                                                              the author’s experience and encounters with the
-                            GOSPELS OF THE INNER VOID                                         supernatural. The author discusses various “demonic
-                            A collection of the poetry and musings of Edgar                   powers” and their ability to enter our world through
-                            Harkness, privately published by a vanity press in                the mind by sowing “seeds” that grow into doorways of
+## Conspiracies Of Yeal
+Privately published, a limited number of copies remain, with many destroyed due to its dark subject matter. This is a diatribe against life and humanity by a person known only as Yeal. Within a bitter, often vile, text are numerous mentions of the Mythos, the dark places of Earth’s Dreamlands, and the certain doom soon to be visited on this planet. Makes specific mention of the entity Groth-Golka and describes at length the process to become a servant of Hastur the Unspeakable. Highly sought by serious occultists, this exceedingly rare tome fetched a high price the few times it has come onto the collectors’ market.
 
-                                        OCCULT SECRETS
-                                      & THE GOLDEN DAWN
+Conspiracies of Yeal, English, by Yeal, 1803
 
-a kind. Those with some Cthulhu Mythos knowledge
-may be able to decipher certain sections relating to
-the planet Yuggoth and the monstrous mi-go. Possibly
-obtained via well-connected occultists and booksellers.
+- Sanity Loss: 2D8 • Cthulhu Mythos: +5/+10 percentiles • Mythos Rating: 32 • Study: 37 weeks • Suggested Spells: Consume Memories, Corruption of the Sacred, Dho Formula, Dread Curse of Azathoth, Drown Mind, Steal Life, Steal Life’s Blood, Unspeakable Promise; others as desired by the Keeper.
 
-Illuminatos Cosmiques, French, by Fedele Sepulcri,
+## Gospels Of The Inner Void
+A collection of the poetry and musings of Edgar Harkness, privately published by a vanity press in
 
-                                                                                                                           Unaussprechlichen Kulten
-translator unknown, 1742
- • Sanity Loss: 2D6
- • Cthulhu Mythos: +4/+6 percentiles
- • Mythos Rating: 33
- • Study: 42 weeks
- • Suggested Spells: Invoke Invisible Servant
-   (Summon/Bind Star Vampire), Prinn’s Crux Ansata,
-   Command Ghost, Voorish Sign; others as desired by
-   the Keeper.
+Instollar Daemonical
 
-INSTOLLAR DAEMONICAL
-Written as Instollar Demoniczny by the enigmatic
-Polish occultist Casper Volks in 1532, this 1799 English
-translation details much of Volks’ magical workings
-and thoughts on the cosmos, reality, and some Mythos
-entities, and refers to Cthulhu’s “daughter” and other
-mysterious spawn. While the publisher placed copies
-in the legal deposit libraries, the majority of the print
-run burned in a mysterious fire, with surviving copies
-now highly sought after.                                          Doctrine (published 1888, see page 71). Available at
-                                                                  the legal deposit libraries and in esoteric bookshops.
-Instollar Daemonical, English, by Casper Volks,
-translator unknown, 1799                                          Isis Unveiled, English, by Madame Helena Blavatsky,
- • Sanity Loss: 2D6                                               1877
- • Cthulhu Mythos: +3/+7 percentiles                               • No Cthulhu Mythos gain, Sanity loss, or spells
- • Mythos Rating: 33                                               • Study: 4 weeks
- • Study: 38 weeks                                                 • Other: Occult +6%
- • Suggested Spells: Baneful Dust of Hermes
-   Trismegistus, Bestow Glimpse of Truth, Bless Blade,            NAMELESS CULTS
-   Contact Rat-Thing, Contact Spirits of the Dead, Dismiss        Details numerous cults and secret societies, human
-   Spirit, Enchant Whistle, Implant Fear, Powder of Ibn-          and otherwise, and their varied means and methods of
-   Ghazi, Warmth of Mind; others as desired by the Keeper.        worship. Significant sections concern the worship of
-                                                                  Cthulhu and Ghatanothoa.
-ISIS UNVEILED                                                        Two editions of this book arrived during the
-Madame Blavatsky‘s first book, published 1877. The                Victorian age. The first, Unaussprechlichen Kulten, is
-first printing of 1,000 volumes sold out in ten days.             in German and surfaced in Hamburg in 1839, while
-The title refers to the “true nature” of the reality              an English translation, called Nameless Cults, emerged
-and magic revealed within. The text consists of two               in London in 1845. Copies of the first, illustrated
-volumes: the first, on occult science, describing                 edition are incredibly rare, although there is one in
-the supernatural forces of nature and exploring                   the Bodleian Library in Oxford. The English edition
-such subjects as elementals, psychic phenomena                    is more common, and there is one in each of the legal
-(e.g., mesmerism), and the “Inner and Outer Man;”                 deposit libraries.
-the second discusses theology and the similarity of
-Christianity to Eastern religions. Nothing in these               Unaussprechlichen Kulten, German, by Friedrich
-texts is based on the Book of Dzyan, and nothing has              Wilhelm von Junzt, 1839
-a Mythos origin. She contradicts herself regarding                 • Sanity Loss: 2D8
-many of the revelations in her next work, The Secret               • Cthulhu Mythos: +5/+10 percentiles
+London. Many of the poems concern Mythos entities, along with their habits and desires, with particular attention given to the Elder God Nodens and to nightgaunts. Investigators can find copies in the libraries of Trinity College, Dublin, and the University of St. Andrews, Scotland.
 
-                                                                  CHAPTER 2
+Gospels of the Inner Void, English, by Edgar Hark- ness, 1793 • Sanity Loss: 1D4 • Cthulhu Mythos: +1/+3 percentiles • Mythos Rating: 12 • Study: 8 weeks • Suggested Spells: Contact Nodens, Summon/Bind Nightgaunt; others as desired by the Keeper.
 
-                                                                                      The British Museum holds two different versions of
-                                                                                   this, most horrible of Mythos tomes. One is a black-
-                                                                                   letter folio, Latin translation by Olaus Wormius
-                                                                                   (printed in Germany, 15th century). Requires special
-                                                                                   permission from the British Museum’s Director to
-                                                                                   gain access (Edward Augustus Bond, 1873–1888;
-                                                                                   Edward Maunde Thompson, 1888–1909). The second
-                                                                                   is an expurgated, hand-written English translation by
-                                                                                   Dr. John Dee (1586); this text does not appear in the
-                                                                                   Reading Room Catalogue, and is kept in the museum’s
-                                                                                   stores along with Dee’s personal and magical
-                                                                                   accoutrements, including a crystal ball and inscribed
-                                                                                   magical disks of wax and gold.
+## Illuminatos Cosmiques
+Written by Fedele Sepulcri and originally published in Italian as Illuminatos Cosmica in 1698, this 1742 French translation is somewhat easier to find. The text of this large volume consists of many chapters on esoteric subjects ranging from magical rites to supernatural creatures of the Middle East. Running throughout the text is a discussion of the Arab world, drawn from the author’s experience and encounters with the supernatural. The author discusses various “demonic powers” and their ability to enter our world through the mind by sowing “seeds” that grow into doorways of
 
-                                                                                   Necronomicon, Latin, translated by Olaus Wormius,
-                                                                                    • Sanity Loss: 2D10
-                                                                                    • Cthulhu Mythos: +5/+11 percentiles
-                                                                                    • Mythos Rating: 48
+## Occult Secrets
+& THE GOLDEN DAWN
+
+a kind. Those with some Cthulhu Mythos knowledge may be able to decipher certain sections relating to the planet Yuggoth and the monstrous mi-go. Possibly obtained via well-connected occultists and booksellers.
+
+Illuminatos Cosmiques, French, by Fedele Sepulcri, translator unknown, 1742 • Sanity Loss: 2D6 • Cthulhu Mythos: +4/+6 percentiles • Mythos Rating: 33 • Study: 42 weeks • Suggested Spells: Invoke Invisible Servant (Summon/Bind Star Vampire), Prinn’s Crux Ansata, Command Ghost, Voorish Sign; others as desired by the Keeper.
+
+## Instollar Daemonical
+Written as Instollar Demoniczny by the enigmatic Polish occultist Casper Volks in 1532, this 1799 English translation details much of Volks’ magical workings and thoughts on the cosmos, reality, and some Mythos entities, and refers to Cthulhu’s “daughter” and other mysterious spawn. While the publisher placed copies in the legal deposit libraries, the majority of the print run burned in a mysterious fire, with surviving copies now highly sought after.
+
+Instollar Daemonical, English, by Casper Volks, translator unknown, 1799
+
+- Sanity Loss: 2D6 • Cthulhu Mythos: +3/+7 percentiles • Mythos Rating: 33 • Study: 38 weeks • Suggested Spells: Baneful Dust of Hermes Trismegistus, Bestow Glimpse of Truth, Bless Blade, Contact Rat-Thing, Contact Spirits of the Dead, Dismiss Spirit, Enchant Whistle, Implant Fear, Powder of Ibn- Ghazi, Warmth of Mind; others as desired by the Keeper.
+
+## Isis Unveiled
+Madame Blavatsky‘s first book, published 1877. The first printing of 1,000 volumes sold out in ten days. The title refers to the “true nature” of the reality and magic revealed within. The text consists of two volumes: the first, on occult science, describing the supernatural forces of nature and exploring such subjects as elementals, psychic phenomena (e.g., mesmerism), and the “Inner and Outer Man;” the second discusses theology and the similarity of Christianity to Eastern religions. Nothing in these texts is based on the Book of Dzyan, and nothing has a Mythos origin. She contradicts herself regarding many of the revelations in her next work, The Secret
+
+Unaussprechlichen Kulten
+
+Doctrine (published 1888, see page 71). Available at the legal deposit libraries and in esoteric bookshops.
+
+Isis Unveiled, English, by Madame Helena Blavatsky, • No Cthulhu Mythos gain, Sanity loss, or spells • Study: 4 weeks • Other: Occult +6%
+
+## Nameless Cults
+Details numerous cults and secret societies, human and otherwise, and their varied means and methods of worship. Significant sections concern the worship of Cthulhu and Ghatanothoa. Two editions of this book arrived during the Victorian age. The first, Unaussprechlichen Kulten, is in German and surfaced in Hamburg in 1839, while an English translation, called Nameless Cults, emerged in London in 1845. Copies of the first, illustrated edition are incredibly rare, although there is one in the Bodleian Library in Oxford. The English edition is more common, and there is one in each of the legal deposit libraries.
+
+Unaussprechlichen Kulten, German, by Friedrich Wilhelm von Junzt, 1839 • Sanity Loss: 2D8 • Cthulhu Mythos: +5/+10 percentiles
+
 Necronomicon
 
-                                                                                    • Study: 66 weeks
-                                                                                    • Suggested Spells: Call/Dismiss Azathoth, Call/
-                                                                                      Dismiss Hastur, Call/Dismiss Shub-Niggurath, Call/
-                                                                                      Dismiss Yog-Sothoth, Contact Ghoul, Contact Deity:
-                                                                                      Nyarlathotep, Dominate, Dread Curse of Azathoth,
-                                                                                      Dust of Suleiman, Elder Sign, Powder of Ibn-Ghazi,
-                • Mythos Rating: 45                                                   Resurrection, Shrivelling, Summon/Bind Byakhee,
-                • Study: 52 weeks                                                     Summon/Bind Fire Vampire, Summon/Bind Servitor
-                • Suggested Spells: Approach Brother (Contact Ghoul),                 of the Outer Gods, Voorish Sign; others as desired
-                  Barrier of Naach-Tith, Beckon Great One (Contact                    by the Keeper.
-                  Dagon), Call Aether Devil (Contact Mi-Go), Call Forth the
-                  Sun (Call/Dismiss Azathoth), Call Forth the Horned Man           Necronomicon, English, translated by Dr. John Dee,
-                  (Call/Dismiss Nyarlathotep), Call Forth the Woodland             1586
-                  Goddess (Call/Dismiss Shub-Niggurath), Command Airy               • Sanity Loss: 2D10
-                  Travellers (Summon/Bind Byakhee), Command the Trees               • Cthulhu Mythos: +5/+10 percentiles
-                  (Summon/Bind Dark Young), Command the Unknown                     • Mythos Rating: 45
-                  (Call/Dismiss Ghatanothoa), Contact Children of the               • Study: 50 weeks
-                  Deep (Contact Deep Ones), Revivify (Resurrection).                • Suggested Spells: Call Forth the Angel Yazrael
-                                                                                      (Call/Dismiss Yog-Sothoth), Consult Dark Servant
-               Nameless Cults, English (flawed text), translator                      (Contact Ghoul), Consult Ye Spirit of the Earth
-               unknown, 1845                                                          (Contact Nyarlathotep), Dominate, Dust of Suleiman,
-                • Sanity Loss: 2D8                                                    Elder Sign, Powder of Ibn-Ghazi, Voorish Sign; others
-                • Cthulhu Mythos: +4/+8 percentiles                                   as desired by the Keeper.
-                • Mythos Rating: 36
-                • Study: 48 weeks                                                  OF STARS AND BLOOD
-                • Suggested Spells: as per Unaussprechlichen Kulten,               Said to be the magical journal of Goody Whipple,
-                  but most of these versions are incomplete or faulty.             executed for witchcraft in 1646. Some scholars believe
-                                                                                   this book’s contents, edited by Thomas Victor, is
-               NECRONOMICON                                                        heavily adulterated by Victor’s own musings. While
-               Condemned and destroyed by the Church, only five copies             much of its content appears to be speculation at best,
-               of the Necronomicon are known to exist. An immense                  it allegedly contains recipes for various potions and
-               compendium of lore, touching on numerous and varied                 brews, as well as Whipple’s grimoire. Available at the
-               aspect of the Mythos, including summoning rituals and               legal deposit libraries.
-               prophecies, as well as magical charts and star maps.
+- Mythos Rating: 45 • Study: 52 weeks • Suggested Spells: Approach Brother (Contact Ghoul), Barrier of Naach-Tith, Beckon Great One (Contact Dagon), Call Aether Devil (Contact Mi-Go), Call Forth the Sun (Call/Dismiss Azathoth), Call Forth the Horned Man (Call/Dismiss Nyarlathotep), Call Forth the Woodland Goddess (Call/Dismiss Shub-Niggurath), Command Airy Travellers (Summon/Bind Byakhee), Command the Trees (Summon/Bind Dark Young), Command the Unknown (Call/Dismiss Ghatanothoa), Contact Children of the Deep (Contact Deep Ones), Revivify (Resurrection).
 
-                                      OCCULT SECRETS
-                                    & THE GOLDEN DAWN
-Of Stars and Blood, English, by Whipple, editor
-Thomas Victor, 1768
+Nameless Cults, English (flawed text), translator unknown, 1845 • Sanity Loss: 2D8 • Cthulhu Mythos: +4/+8 percentiles • Mythos Rating: 36 • Study: 48 weeks • Suggested Spells: as per Unaussprechlichen Kulten, but most of these versions are incomplete or faulty.
 
- • Sanity Loss: 1D6
- • Cthulhu Mythos: +1/+2 percentiles
- • Mythos Rating: 9
- • Study: 8 weeks
+## Necronomicon
+Condemned and destroyed by the Church, only five copies of the Necronomicon are known to exist. An immense compendium of lore, touching on numerous and varied aspect of the Mythos, including summoning rituals and prophecies, as well as magical charts and star maps.
 
-                                                                                                                           The King in Yellow
- • Suggested Spells: Augury, Awaken the Beast, Bat
-   Form, Blight/Bless Crop, Brew Love Philter, Create
-   Charm, Create Storm, Curse, Dowsing, Healing, Ill
-   Luck, Impeccable Throw.
+The British Museum holds two different versions of this, most horrible of Mythos tomes. One is a black- letter folio, Latin translation by Olaus Wormius (printed in Germany, 15th century). Requires special permission from the British Museum’s Director to gain access (Edward Augustus Bond, 1873–1888; Edward Maunde Thompson, 1888–1909). The second is an expurgated, hand-written English translation by Dr. John Dee (1586); this text does not appear in the Reading Room Catalogue, and is kept in the museum’s stores along with Dee’s personal and magical accoutrements, including a crystal ball and inscribed magical disks of wax and gold.
 
-THE GOLDEN BOUGH (FROM 1890)
-A comparative study of worldwide mythology and re-
-ligion, published in two volumes in 1890. The text con-
-cerns rites of worship (notably fertility rites), divine
-sacrifice (including human), symbols, and the death
-and rebirth of gods. A key theme is the repetition and
-similarity of religious rites across differing cultures,
-which Frazer theorizes as having a possible single
-root source. Copies are available at the legal deposit
-libraries, as well as quality bookshops.
+Necronomicon, Latin, translated by Olaus Wormius, • Sanity Loss: 2D10 • Cthulhu Mythos: +5/+11 percentiles • Mythos Rating: 48 • Study: 66 weeks • Suggested Spells: Call/Dismiss Azathoth, Call/ Dismiss Hastur, Call/Dismiss Shub-Niggurath, Call/ Dismiss Yog-Sothoth, Contact Ghoul, Contact Deity: Nyarlathotep, Dominate, Dread Curse of Azathoth, Dust of Suleiman, Elder Sign, Powder of Ibn-Ghazi, Resurrection, Shrivelling, Summon/Bind Byakhee, Summon/Bind Fire Vampire, Summon/Bind Servitor of the Outer Gods, Voorish Sign; others as desired by the Keeper.
 
-The Golden Bough, English, by James Frazer, 1890
- • Sanity Loss: 1D2
- • No Cthulhu Mythos gain or spells
- • Other: Occult +5%                                            THE BOOK OF THE SACRED MAGIC OF
-                                                                ABRAMELIN THE MAGE (FROM 1897)
-THE KING IN YELLOW (FROM 1895)                                  A work of monotheistic, ethical magic, emphasizing the
-A two-act play, first published in France (nearly all           importance of living a good and righteous life under
-copies ended up seized and destroyed) but translated            the judgment of God. Investigators visiting Paris after
-into English by early 1895; the cover of the English            1892 might visit Samuel Liddell MacGregor Mathers
-version is embossed with a Yellow Sign. There is one            (see Occult & Folklore Figures, page 128) as he
-English copy in each of the legal deposit libraries             translates The Sacred Magic of Abramelin the Mage from
-from 1895 onward.                                               an incomplete 18th-century French manuscript copy of
-  After an initial reading of the play, viewing the             a medieval German text. Once published in English
-Yellow Sign provokes a one-time Sanity roll (0/1D6              translation in 1897, any occultist or bookseller should
-loss). The text is an ambiguous, dreamlike play that            be able to secure a copy of this text, which teaches the
-opens readers to the corruption posed by the King in            ritual for summoning a Holy Guardian Angel (see The
-Yellow. Those of an artistic bent become obsessed and           Abramelin Ritual, page 63).
-compelled to reread the play, and open themselves
-up to the call of “That Which Should Not Be Named.”             The Book of the Sacred Magic of Abramelin the
-                                                                Mage, English, by Abraham of Worms, translated by
-The King in Yellow, English, author and translator              Mathers, 1897
-unknown, 1895                                                     (Information in parentheses is for the earlier, more
- • Sanity Loss: 1D10                                            complete, German version.)
- • Cthulhu Mythos: +1/+4 percentiles                             • Sanity Loss: 1D2 (1D3)
- • Mythos Rating: 15                                             • Cthulhu Mythos: +1/+1 (+1/+2) percentiles
- • Study: 1 week                                                 • Mythos Rating: 6 (9)
- • Suggested Spells: none                                        • Study: 5 (6) weeks
-                                                                 • Spells: The Abramelin Ritual
-                                                                 • Other: Occult +8% (+10%)
+Necronomicon, English, translated by Dr. John Dee, • Sanity Loss: 2D10 • Cthulhu Mythos: +5/+10 percentiles • Mythos Rating: 45 • Study: 50 weeks • Suggested Spells: Call Forth the Angel Yazrael (Call/Dismiss Yog-Sothoth), Consult Dark Servant (Contact Ghoul), Consult Ye Spirit of the Earth (Contact Nyarlathotep), Dominate, Dust of Suleiman, Elder Sign, Powder of Ibn-Ghazi, Voorish Sign; others as desired by the Keeper.
+
+## Of Stars And Blood
+Said to be the magical journal of Goody Whipple, executed for witchcraft in 1646. Some scholars believe this book’s contents, edited by Thomas Victor, is heavily adulterated by Victor’s own musings. While much of its content appears to be speculation at best, it allegedly contains recipes for various potions and brews, as well as Whipple’s grimoire. Available at the legal deposit libraries.
+
+## Occult Secrets
+& THE GOLDEN DAWN
+
+Of Stars and Blood, English, by Whipple, editor Thomas Victor, 1768
+
+- Sanity Loss: 1D6 • Cthulhu Mythos: +1/+2 percentiles • Mythos Rating: 9 • Study: 8 weeks • Suggested Spells: Augury, Awaken the Beast, Bat Form, Blight/Bless Crop, Brew Love Philter, Create Charm, Create Storm, Curse, Dowsing, Healing, Ill Luck, Impeccable Throw.
+
+## The Golden Bough (From 1890)
+A comparative study of worldwide mythology and re- ligion, published in two volumes in 1890. The text con- cerns rites of worship (notably fertility rites), divine sacrifice (including human), symbols, and the death and rebirth of gods. A key theme is the repetition and similarity of religious rites across differing cultures, which Frazer theorizes as having a possible single root source. Copies are available at the legal deposit libraries, as well as quality bookshops.
+
+The Golden Bough, English, by James Frazer, 1890 • Sanity Loss: 1D2 • No Cthulhu Mythos gain or spells • Other: Occult +5%
+
+## The King In Yellow (From 1895)
+A two-act play, first published in France (nearly all copies ended up seized and destroyed) but translated into English by early 1895; the cover of the English version is embossed with a Yellow Sign. There is one English copy in each of the legal deposit libraries from 1895 onward. After an initial reading of the play, viewing the Yellow Sign provokes a one-time Sanity roll (0/1D6 loss). The text is an ambiguous, dreamlike play that opens readers to the corruption posed by the King in Yellow. Those of an artistic bent become obsessed and compelled to reread the play, and open themselves up to the call of “That Which Should Not Be Named.”
+
+The King in Yellow, English, author and translator unknown, 1895 • Sanity Loss: 1D10 • Cthulhu Mythos: +1/+4 percentiles • Mythos Rating: 15 • Study: 1 week • Suggested Spells: none
+
+The King in Yellow
+
+## The Book Of The Sacred Magic Of
+## Abramelin The Mage (From 1897)
+A work of monotheistic, ethical magic, emphasizing the importance of living a good and righteous life under the judgment of God. Investigators visiting Paris after 1892 might visit Samuel Liddell MacGregor Mathers (see Occult & Folklore Figures, page 128) as he translates The Sacred Magic of Abramelin the Mage from an incomplete 18th-century French manuscript copy of a medieval German text. Once published in English translation in 1897, any occultist or bookseller should be able to secure a copy of this text, which teaches the ritual for summoning a Holy Guardian Angel (see The Abramelin Ritual, page 63).
+
+The Book of the Sacred Magic of Abramelin the Mage, English, by Abraham of Worms, translated by Mathers, 1897 (Information in parentheses is for the earlier, more complete, German version.) • Sanity Loss: 1D2 (1D3) • Cthulhu Mythos: +1/+1 (+1/+2) percentiles • Mythos Rating: 6 (9) • Study: 5 (6) weeks • Spells: The Abramelin Ritual • Other: Occult +8% (+10%)
